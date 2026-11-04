@@ -24,8 +24,9 @@ OCR_UNLIMITED_LANGS=
   [`canary-run.json`](canary-run.json).
 - Real 100-page GLSL specification: 100/100 pages, 26.8 min, no warnings/degenerate
   flags; see [`real-document-validation.md`](real-document-validation.md).
-- Real 200-page attempt exposed runaway table generation and exceeded the 30-minute client
-  timeout; caps/retry were added, but the 200-page real run has not been repeated.
+- Real 200-page attempt with a 4,096-token page cap still produced 369 repeated table
+  rows at page 179 and was stopped. Caps were tightened to 2,048/1,024; a clean real
+  200-page table-heavy run remains pending and is not production-ready.
 
 ## Rollout sequence
 

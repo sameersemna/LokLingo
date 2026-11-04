@@ -22,6 +22,16 @@ Status: smoke test only; no language allowlist change.
 - Decision: promising for zh/ja/ko, but the sample is mixed-script and vertical. Keep it
   out of the allowlist until a per-language real corpus is evaluated.
 
+### German real document (`DWD_grid_berlin.pdf`, first 2 pages)
+
+- Unlimited OCR: 2/2 pages, 15.7 s, 853 chars, 0 warnings.
+- PaddleOCR: 20.1 s, 1,067 chars, no warnings.
+- Against the PDF text layer, Unlimited OCR CER 0.2466 / WER 0.4699; Paddle OCR
+  CER 0.6721 / WER 0.8916. The text-layer reference includes layout artifacts, so this
+  is directional, not a final quality score.
+- Decision: German is the strongest real-language candidate so far, but the allowlist
+  remains empty until a reviewed corpus is approved.
+
 ### Real-world scene (`frontend/public/samples/realworld_overlay.jpg`)
 
 - Unlimited OCR returned a small mixed Chinese/Bengali fragment. The image is a scene,

@@ -21,20 +21,22 @@
 
 ## 200-page attempt
 
-An earlier 200-page run against the same real document exceeded the 30-minute client timeout.
-The sidecar was still generating on a complex table around page 186, producing a runaway
-sequence of repeated table rows. That output was discarded.
+The first 200-page attempt exceeded the 30-minute client timeout while generating a runaway
+table around page 186. After adding a 4,096-token page budget and degeneration retry, a second
+200-page attempt reached page 179 but still generated **369 repeated table rows**; it was
+stopped rather than returning a corrupt document.
 
 Mitigations added afterward:
 
-- Per-page output budget reduced from 20,000 to 4,096 tokens.
+- Per-page output budget reduced further to **2,048** tokens.
+- Degenerate-page retry uses a **1,024**-token budget.
 - Sidecar caps v1 total context using the requested output budget.
-- Table-row/character/repetition degeneration detection and single-page retry.
-- Backend Unlimited provider timeout raised from 900 s to 3,600 s.
+- Table rows above 80, excessive characters, and repeated lines trigger degeneration flags.
+- Backend Unlimited provider timeout raised to 3,600 s.
 
-The 200-page real-document run has not been re-run after these changes. A 200-page real run
-is expected to take roughly one hour and should be executed asynchronously or with an
-extended job budget.
+A clean real 200-page table-heavy run remains **pending**. It should be executed
+asynchronously with a larger budget and a table-specific strategy; it is not safe to enable
+this path as a default.
 
 ## Rough text-layer comparison
 

@@ -26,6 +26,9 @@ Reports:
 - Real GLSL 4.60.7 specification, first 100 pages: 100/100 pages, 217,905 chars,
   no warnings/degenerate flags, ~26.8 min. A 200-page attempt exposed runaway table
   generation and timed out; caps/retry were added but the 200-page real run is pending.
+- Real German DWD 2-page sample vs PDF text layer: UOCR CER 0.2466/WER 0.4699,
+  Paddle CER 0.6721/WER 0.8916 (directional; layout artifacts). German is the strongest
+  real-language candidate but is not yet allowlisted.
 - Arabic sample: UOCR output was garbled/reversed; PaddleOCR lacks an Arabic model in
   this image. Arabic stays out of the allowlist.
 - Mixed CJK sample: UOCR captured Chinese, Japanese, and Korean; PaddleOCR omitted the

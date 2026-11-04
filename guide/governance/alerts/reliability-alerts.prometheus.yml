@@ -181,3 +181,36 @@ groups:
         annotations:
           summary: LokLingo metrics endpoint is down
           description: Prometheus cannot scrape LokLingo metrics proxy — backend or proxy may be unavailable.
+
+  - name: loklingo-unlimited-ocr
+    interval: 30s
+    rules:
+      - alert: LokLingoOCRUnlimitedFallbackDetected
+        expr: increase(loklingo_ocr_unlimited_fallback_total[10m]) > 0
+        for: 5m
+        labels:
+          severity: warning
+          service: loklingo-ocr
+        annotations:
+          summary: Unlimited OCR fell back to PaddleOCR
+          description: At least one Unlimited OCR request fell back internally in the last 10 minutes.
+
+      - alert: LokLingoOCRUnlimitedDegeneratePages
+        expr: increase(loklingo_ocr_unlimited_degenerate_pages_total[10m]) > 0
+        for: 5m
+        labels:
+          severity: warning
+          service: loklingo-ocr
+        annotations:
+          summary: Unlimited OCR produced degenerate pages
+          description: Repeated-line/runaway-table pages were detected in the last 10 minutes.
+
+      - alert: LokLingoOCRUnlimitedEnabledWithoutTraffic
+        expr: loklingo_ocr_unlimited_enabled == 1 and increase(loklingo_ocr_unlimited_requests_total[30m]) == 0
+        for: 30m
+        labels:
+          severity: info
+          service: loklingo-ocr
+        annotations:
+          summary: Unlimited OCR is enabled but unused
+          description: The engine has been enabled for 30 minutes with no requests; verify configuration.

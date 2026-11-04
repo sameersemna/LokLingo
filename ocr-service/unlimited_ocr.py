@@ -13,6 +13,7 @@ import logging
 import math
 import os
 import re
+import threading
 import urllib.error
 import urllib.request
 from typing import Any
@@ -20,6 +21,61 @@ from typing import Any
 from PIL import Image
 
 logger = logging.getLogger("loklingo.ocr.unlimited")
+
+_STATS_LOCK = threading.Lock()
+_STATS = {
+    "requests_total": 0,
+    "pages_requested_total": 0,
+    "pages_returned_total": 0,
+    "degenerate_pages_total": 0,
+    "fallback_total": 0,
+}
+
+
+def record_request(pages_in: int, pages_out: int) -> None:
+    with _STATS_LOCK:
+        _STATS["requests_total"] += 1
+        _STATS["pages_requested_total"] += pages_in
+        _STATS["pages_returned_total"] += pages_out
+
+
+def record_page_quality(quality: dict[str, Any]) -> None:
+    if quality.get("degenerate"):
+        with _STATS_LOCK:
+            _STATS["degenerate_pages_total"] += 1
+
+
+def record_fallback() -> None:
+    with _STATS_LOCK:
+        _STATS["fallback_total"] += 1
+
+
+def metrics_text() -> str:
+    with _STATS_LOCK:
+        values = dict(_STATS)
+    return "\n".join(
+        [
+            "# HELP loklingo_ocr_unlimited_requests_total Total Unlimited OCR requests.",
+            "# TYPE loklingo_ocr_unlimited_requests_total counter",
+            f"loklingo_ocr_unlimited_requests_total {values['requests_total']}",
+            "# HELP loklingo_ocr_unlimited_pages_requested_total Pages sent to Unlimited OCR.",
+            "# TYPE loklingo_ocr_unlimited_pages_requested_total counter",
+            f"loklingo_ocr_unlimited_pages_requested_total {values['pages_requested_total']}",
+            "# HELP loklingo_ocr_unlimited_pages_returned_total Pages returned by Unlimited OCR.",
+            "# TYPE loklingo_ocr_unlimited_pages_returned_total counter",
+            f"loklingo_ocr_unlimited_pages_returned_total {values['pages_returned_total']}",
+            "# HELP loklingo_ocr_unlimited_degenerate_pages_total Degenerate pages detected.",
+            "# TYPE loklingo_ocr_unlimited_degenerate_pages_total counter",
+            f"loklingo_ocr_unlimited_degenerate_pages_total {values['degenerate_pages_total']}",
+            "# HELP loklingo_ocr_unlimited_fallback_total Internal Paddle fallbacks.",
+            "# TYPE loklingo_ocr_unlimited_fallback_total counter",
+            f"loklingo_ocr_unlimited_fallback_total {values['fallback_total']}",
+            "# HELP loklingo_ocr_unlimited_enabled Whether the Unlimited OCR engine is enabled.",
+            "# TYPE loklingo_ocr_unlimited_enabled gauge",
+            f"loklingo_ocr_unlimited_enabled {1 if OCR_UNLIMITED_ENABLED else 0}",
+            "",
+        ]
+    )
 
 OCR_UNLIMITED_ENABLED = os.getenv("OCR_UNLIMITED_ENABLED", "false").strip().lower() in {
     "1",
@@ -45,7 +101,10 @@ OCR_UNLIMITED_LANGS = {
 }
 OCR_UNLIMITED_DPI = int(os.getenv("OCR_UNLIMITED_DPI", "200").strip() or "200")
 OCR_UNLIMITED_MAX_OUTPUT_TOKENS_PER_PAGE = int(
-    os.getenv("OCR_UNLIMITED_MAX_OUTPUT_TOKENS_PER_PAGE", "4096").strip() or "4096"
+    os.getenv("OCR_UNLIMITED_MAX_OUTPUT_TOKENS_PER_PAGE", "2048").strip() or "2048"
+)
+OCR_UNLIMITED_RETRY_OUTPUT_TOKENS = int(
+    os.getenv("OCR_UNLIMITED_RETRY_OUTPUT_TOKENS", "1024").strip() or "1024"
 )
 
 
@@ -210,7 +269,7 @@ def is_degenerate_page(text: str) -> bool:
     value = text or ""
     if len(value) > 40000:
         return True
-    if value.count("<tr") > 200:
+    if value.count("<tr") > 80:
         return True
     if repeated_line_ratio(value) > 0.4:
         return True
@@ -494,6 +553,7 @@ def request_unlimited_pdf(
     if finish_reason == "length":
         text = text  # Length is already partial output; quality manager will flag it.
     pages = _split_pages(text)
+    record_request(len(page_images), len(pages))
     if len(pages) != len(page_images):
         if strict:
             raise RuntimeError(
@@ -535,4 +595,6 @@ def request_unlimited_image(image: Image.Image) -> tuple[list[dict[str, Any]], s
     )
     quality["truncated"] = str(response.get("finish_reason") or "") == "length"
     quality["warnings"] = warnings
+    record_request(1, 1)
+    record_page_quality(quality)
     return blocks, plain_text, quality

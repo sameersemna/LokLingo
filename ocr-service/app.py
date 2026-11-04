@@ -19,7 +19,7 @@ from urllib import parse as urllib_parse
 from urllib import request as urllib_request
 
 import numpy as np
-from fastapi import FastAPI, HTTPException, Request, UploadFile
+from fastapi import FastAPI, HTTPException, Request, Response, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from paddleocr import PaddleOCR
 from pdf2image import convert_from_path, pdfinfo_from_path
@@ -36,6 +36,7 @@ OCR_UNLIMITED_LANGS = unlimited_ocr.OCR_UNLIMITED_LANGS
 OCR_UNLIMITED_FALLBACK_TO_PADDLE = unlimited_ocr.OCR_UNLIMITED_FALLBACK_TO_PADDLE
 OCR_UNLIMITED_DPI = unlimited_ocr.OCR_UNLIMITED_DPI
 OCR_UNLIMITED_MAX_OUTPUT_TOKENS_PER_PAGE = unlimited_ocr.OCR_UNLIMITED_MAX_OUTPUT_TOKENS_PER_PAGE
+OCR_UNLIMITED_RETRY_OUTPUT_TOKENS = unlimited_ocr.OCR_UNLIMITED_RETRY_OUTPUT_TOKENS
 OCR_UNLIMITED_MAX_PAGES_PER_REQUEST = unlimited_ocr.OCR_UNLIMITED_MAX_PAGES_PER_REQUEST
 OCR_UNLIMITED_PAGE_OVERLAP = unlimited_ocr.OCR_UNLIMITED_PAGE_OVERLAP
 # Request timeout stays app-local, mirroring the OCR service configuration.
@@ -1950,6 +1951,11 @@ def _gpu_available() -> bool:
         return False
 
 
+@app.get("/metrics")
+def metrics() -> Response:
+    return Response(content=unlimited_ocr.metrics_text(), media_type="text/plain; version=0.0.4")
+
+
 @app.get("/health")
 def health() -> dict:
     with _cache_lock:
@@ -2047,6 +2053,7 @@ def ocr_image(req: OCRImageRequest) -> OCRImageResponse:
                 resolved_engine = "unlimited"
         except Exception as exc:
             if unlimited_ocr.OCR_UNLIMITED_FALLBACK_TO_PADDLE:
+                unlimited_ocr.record_fallback()
                 logger.warning("Unlimited image OCR failed; falling back to PaddleOCR: %s", exc)
                 blocks = _ocr_pil_image(
                     image,
@@ -2262,7 +2269,7 @@ def _request_unlimited_window(
                 single = unlimited_ocr.request_unlimited_pdf(
                     [images_by_page[page_number]],
                     [page_number],
-                    max_tokens=OCR_UNLIMITED_MAX_OUTPUT_TOKENS_PER_PAGE,
+                    max_tokens=OCR_UNLIMITED_RETRY_OUTPUT_TOKENS,
                     strict=False,
                 )
                 if single and unlimited_ocr.is_degenerate_page(single[0][1]) is False:
@@ -2376,6 +2383,7 @@ def _ocr_pdf_with_unlimited(
                     )
                     if quality.get("repetition_ratio", 0.0) > 0.05:
                         page_warnings.append(f"page {absolute_page}: possible repeated output detected")
+                    unlimited_ocr.record_page_quality(quality)
                     if quality.get("degenerate"):
                         page_warnings.append(f"page {absolute_page}: degenerate output detected")
                     if quality.get("markup_leak"):
@@ -2445,6 +2453,7 @@ def _ocr_pdf_with_unlimited(
     if any(result is None for result in page_results):
         failed_pages = [index + 1 for index, result in enumerate(page_results) if result is None]
         if OCR_UNLIMITED_FALLBACK_TO_PADDLE:
+            unlimited_ocr.record_fallback()
             result = _ocr_pdf_file(
                 file_path,
                 lang,

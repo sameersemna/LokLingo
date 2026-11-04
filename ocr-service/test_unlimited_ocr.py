@@ -124,6 +124,20 @@ class TestV2Parser(unittest.TestCase):
         self.assertEqual(text, "Title\nBody")
 
 
+class TestMetrics(unittest.TestCase):
+    def test_metrics_text_has_expected_series(self):
+        text = unlimited_ocr.metrics_text()
+        for name in (
+            "loklingo_ocr_unlimited_requests_total",
+            "loklingo_ocr_unlimited_pages_requested_total",
+            "loklingo_ocr_unlimited_pages_returned_total",
+            "loklingo_ocr_unlimited_degenerate_pages_total",
+            "loklingo_ocr_unlimited_fallback_total",
+            "loklingo_ocr_unlimited_enabled",
+        ):
+            self.assertIn(name, text)
+
+
 class TestPostSidecar(unittest.TestCase):
     def test_parses_json_response(self):
         response = io.BytesIO(json.dumps({"text": "ok"}).encode("utf-8"))

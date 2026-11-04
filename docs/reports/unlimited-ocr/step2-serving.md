@@ -44,14 +44,15 @@
 - Offline loading (`HF_HUB_OFFLINE=1`) works from the seeded model cache.
 - Real 100-page GLSL 4.60.7 specification: 100/100 pages, 217,905 chars, 1,608.6 s
   (~26.8 min), no warnings/degenerate flags.
-- A real 200-page attempt exposed runaway table generation and exceeded the 30-minute
-  client timeout. Per-page output caps (4,096) and table/repetition degeneration retry
-  were added; the 200-page real run was not repeated.
+- A real 200-page attempt still generated 369 repeated table rows at page 179 with the
+  4,096-token cap and was stopped. Per-page output was tightened to 2,048 tokens, retry to
+  1,024, and table-row degeneration threshold to 80; a clean real 200-page table-heavy run
+  remains pending.
 - Backend Unlimited provider timeout raised to 3,600 s for long real documents.
 
 ## Remaining validation
 
-- Real-document 100/200-page quality and reproducibility.
+- A clean real 200-page table-heavy run; real 100-page coverage passes.
 - Real-corpus CER/WER/table evaluation and language allowlist.
 - vLLM/SGLang comparison.
 - Real-user canary.
