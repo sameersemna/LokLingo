@@ -34,9 +34,36 @@ Mitigations added afterward:
 - Table rows above 80, excessive characters, and repeated lines trigger degeneration flags.
 - Backend Unlimited provider timeout raised to 3,600 s.
 
-A clean real 200-page table-heavy run remains **pending**. It should be executed
-asynchronously with a larger budget and a table-specific strategy; it is not safe to enable
-this path as a default.
+## 200-page result (2026-11-04, 2,048/1,024 caps)
+
+Pages 1–200 at 150 DPI, run in 10-page chunks through `_ocr_pdf_with_unlimited` (same
+5-page windows, overlap, splitting, and retries as the service) from a one-off OCR
+container; the production OCR service stayed on Paddle.
+
+- Pages: **200/200**, in order; 0 empty, 0 truncated
+- Characters: 437,966
+- Runtime: **2,882 s (~48 min, ~14.4 s/page)**; the 181–190 chunk took 388 s because of
+  one window split and one retry
+- Max table rows on a page: 40 (page 70); no runaway tables. Pages 179–186, which failed
+  in both earlier attempts, came back clean (≤ 28 rows each)
+- One degeneration retry (page 189, recovered) and one 5→3 page-count mismatch (split
+  and recovered)
+- Degenerate flags: **1 (page 190), a false positive.** The page has six display
+  equations, transcribed correctly; the 6 `\[` and 6 `\]` delimiter lines pushed
+  `repeated_line_ratio` to 0.417 (> 0.4). The text after the equations matches the source.
+- Page 200 begins with the correct `imageAtomicMin` syntax table.
+
+The run was set to stop at the first degenerate flag. It stopped at page 190; the
+flag was reviewed as a false positive and the run resumed for pages 191–200.
+
+Fix applied after review: `repeated_line_ratio` now excludes lines containing only
+`\[`, `\]`, or `$$`, so formula-heavy pages are not flagged as degenerate. Regression
+tests cover display-equation and `$$` delimiter pages while preserving genuine
+repeated-content detection.
+
+Table-heavy long documents no longer degenerate at these caps. They still run ~48 min
+per 200 pages, so they need async job handling, and automatic routing still waits on
+the corpus quality gate and canary.
 
 ## Rough text-layer comparison
 
@@ -49,5 +76,7 @@ human-checked ground truth.
 ## Conclusion
 
 Unlimited OCR v1 can process a real 100-page technical specification with complete page
-coverage and no degeneration after the new caps. Real 200-page/table-heavy documents remain
-a long-running, asynchronous workload and require further quality validation.
+coverage and no degeneration after the new caps, and a real 200-page table-heavy run now
+completes 200/200 pages (the one false-positive flag on an equation page has been fixed
+in the detector). These remain a long-running, asynchronous workload and still need
+corpus quality validation.

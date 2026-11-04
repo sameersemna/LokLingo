@@ -25,8 +25,15 @@ OCR_UNLIMITED_LANGS=
 - Real 100-page GLSL specification: 100/100 pages, 26.8 min, no warnings/degenerate
   flags; see [`real-document-validation.md`](real-document-validation.md).
 - Real 200-page attempt with a 4,096-token page cap still produced 369 repeated table
-  rows at page 179 and was stopped. Caps were tightened to 2,048/1,024; a clean real
-  200-page table-heavy run remains pending and is not production-ready.
+  rows at page 179 and was stopped. Caps were tightened to 2,048/1,024.
+- Real 200-page GLSL run at 2,048/1,024 (2026-11-04): 200/200 pages, ~48 min, max 40
+  table rows/page, no runaway tables; one false-positive degenerate flag on an equation
+  page (190). The false positive is fixed: bare `\[`, `\]`, and `$$` lines are now
+  excluded from repeated-line counting. See
+  [`real-document-validation.md`](real-document-validation.md).
+- Current routing decision: automatic routing remains disabled. English and German are
+  the first planned language gate once the corpus is supplied. The residual
+  `transformers==4.57.1` CVE risk and host-level security checks remain open.
 
 ## Rollout sequence
 

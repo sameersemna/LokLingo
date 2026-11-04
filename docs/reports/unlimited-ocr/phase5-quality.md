@@ -25,7 +25,9 @@ Reports:
 
 - Real GLSL 4.60.7 specification, first 100 pages: 100/100 pages, 217,905 chars,
   no warnings/degenerate flags, ~26.8 min. A 200-page attempt exposed runaway table
-  generation and timed out; caps/retry were added but the 200-page real run is pending.
+  generation and timed out; after caps/retry (2,048/1,024) the real 200-page run
+  completed 200/200 pages in ~48 min with one false-positive flag on an equation page
+  (fixed: bare `\[`, `\]`, and `$$` lines are now excluded from repeated-line counting).
 - Real German DWD 2-page sample vs PDF text layer: UOCR CER 0.2466/WER 0.4699,
   Paddle CER 0.6721/WER 0.8916 (directional; layout artifacts). German is the strongest
   real-language candidate but is not yet allowlisted.
