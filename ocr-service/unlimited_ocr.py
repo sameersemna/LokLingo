@@ -257,8 +257,15 @@ def _classify_label(label: str) -> tuple[str, int]:
     return mapping.get(normalized, ("body", 0))
 
 
+_BARE_MATH_DELIMITERS = {r"\[", r"\]", "$$"}
+
+
 def repeated_line_ratio(text: str) -> float:
-    lines = [line.strip() for line in (text or "").splitlines() if line.strip()]
+    lines = [
+        line.strip()
+        for line in (text or "").splitlines()
+        if line.strip() and line.strip() not in _BARE_MATH_DELIMITERS
+    ]
     if len(lines) < 3:
         return 0.0
     return float(len(lines) - len(set(lines))) / float(len(lines))

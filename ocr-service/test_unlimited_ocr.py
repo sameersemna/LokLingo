@@ -80,6 +80,37 @@ class TestRepeatedLines(unittest.TestCase):
     def test_no_repetition(self):
         self.assertEqual(unlimited_ocr.repeated_line_ratio("one\ntwo\nthree"), 0.0)
 
+    def test_ignores_bare_math_delimiters(self):
+        text = "\n".join(
+            [
+                r"\[",
+                "a = b",
+                r"\]",
+                r"\[",
+                "c = d",
+                r"\]",
+                r"\[",
+                "e = f",
+                r"\]",
+                r"\[",
+                "g = h",
+                r"\]",
+                r"\[",
+                "i = j",
+                r"\]",
+                r"\[",
+                "k = l",
+                r"\]",
+            ]
+        )
+        self.assertEqual(unlimited_ocr.repeated_line_ratio(text), 0.0)
+        self.assertFalse(unlimited_ocr.is_degenerate_page(text))
+
+    def test_ignores_bare_dollar_delimiters(self):
+        text = "$$\na = b\n$$\n$$\nc = d\n$$"
+        self.assertEqual(unlimited_ocr.repeated_line_ratio(text), 0.0)
+        self.assertFalse(unlimited_ocr.is_degenerate_page(text))
+
     def test_detects_runaway_table(self):
         text = "<table>" + ("<tr><td>x</td></tr>" * 250) + "</table>"
         self.assertTrue(unlimited_ocr.is_degenerate_page(text))
