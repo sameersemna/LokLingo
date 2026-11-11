@@ -1,7 +1,8 @@
 # Step 13 — Rollout And Rollback Status
 
 The feature is implemented behind an off-by-default flag. CP1 passed (real model load and a
-10-page end-to-end OCR smoke test on GB10). No corpus quality gate or canary has been run yet.
+10-page end-to-end OCR smoke test on GB10). The English/German real-corpus gate passed on
+2026-11-04 ([`real-corpus-eval.md`](real-corpus-eval.md)); the real-user canary has not run yet.
 
 ## Current safe default
 
@@ -31,8 +32,9 @@ OCR_UNLIMITED_LANGS=
   page (190). The false positive is fixed: bare `\[`, `\]`, and `$$` lines are now
   excluded from repeated-line counting. See
   [`real-document-validation.md`](real-document-validation.md).
-- Current routing decision: automatic routing remains disabled. English and German are
-  the first planned language gate once the corpus is supplied. The residual
+- Current routing decision: automatic routing remains disabled. English and German passed
+  the real-corpus gate (72 pages; [`real-corpus-eval.md`](real-corpus-eval.md)) and are
+  the `OCR_UNLIMITED_LANGS` candidates once the real-user canary passes. The residual
   `transformers==4.57.1` CVE risk and host-level security checks remain open.
 
 ## Rollout sequence
@@ -66,7 +68,7 @@ required; the new fields are additive.
 - A separate backend OCR engine for OCR-service outages; the current providers are
   adapters to one service, so this is an architectural limitation rather than a pending
   integration step.
-- Real-document quality gate and language allowlist; synthetic Latin smoke tests are
-  clean but not representative.
+- Language allowlist: English/German passed the corpus gate but are not set until the
+  canary passes; other languages have not been evaluated on real documents.
 - v2 production integration; v2 Transformers probe works but requires a separate parser
   and quality work.

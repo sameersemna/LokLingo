@@ -1,0 +1,1586 @@
+[
+ {
+  "id": "en-eia-mer-p081",
+  "language": "en",
+  "document_type": "statistics",
+  "features": [
+   "table",
+   "clean_digital"
+  ],
+  "source_page": 81,
+  "paddle": {
+   "cer_norm": 0.4139,
+   "wer_norm": 0.4979,
+   "latency_ms": 135329.34
+  },
+  "unlimited": {
+   "cer_norm": 0.441,
+   "wer_norm": 0.43,
+   "latency_ms": 142064.5,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-eia-mer-p081-scan",
+  "language": "en",
+  "document_type": "statistics",
+  "features": [
+   "table",
+   "simulated_scan"
+  ],
+  "source_page": 81,
+  "paddle": {
+   "cer_norm": 0.5197,
+   "wer_norm": 0.6358,
+   "latency_ms": 129742.28
+  },
+  "unlimited": {
+   "cer_norm": 0.4918,
+   "wer_norm": 0.4753,
+   "latency_ms": 138028.99,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-eia-mer-p082",
+  "language": "en",
+  "document_type": "statistics",
+  "features": [
+   "table",
+   "clean_digital"
+  ],
+  "source_page": 82,
+  "paddle": {
+   "cer_norm": 0.3869,
+   "wer_norm": 0.4568,
+   "latency_ms": 108712.33
+  },
+  "unlimited": {
+   "cer_norm": 0.4571,
+   "wer_norm": 0.4271,
+   "latency_ms": 89969.6,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-eia-mer-p082-scan",
+  "language": "en",
+  "document_type": "statistics",
+  "features": [
+   "table",
+   "simulated_scan"
+  ],
+  "source_page": 82,
+  "paddle": {
+   "cer_norm": 0.2427,
+   "wer_norm": 0.262,
+   "latency_ms": 98605.67
+  },
+  "unlimited": {
+   "cer_norm": 0.4627,
+   "wer_norm": 0.4341,
+   "latency_ms": 134006.86,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-eia-mer-p095",
+  "language": "en",
+  "document_type": "statistics",
+  "features": [
+   "table",
+   "clean_digital"
+  ],
+  "source_page": 95,
+  "paddle": {
+   "cer_norm": 0.3892,
+   "wer_norm": 0.4792,
+   "latency_ms": 143576.67
+  },
+  "unlimited": {
+   "cer_norm": 0.4224,
+   "wer_norm": 0.3998,
+   "latency_ms": 96298.55,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-eia-mer-p095-scan",
+  "language": "en",
+  "document_type": "statistics",
+  "features": [
+   "table",
+   "simulated_scan"
+  ],
+  "source_page": 95,
+  "paddle": {
+   "cer_norm": 0.2804,
+   "wer_norm": 0.3468,
+   "latency_ms": 142984.08
+  },
+  "unlimited": {
+   "cer_norm": 0.426,
+   "wer_norm": 0.4034,
+   "latency_ms": 160014.73,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-eia-mer-p117",
+  "language": "en",
+  "document_type": "statistics",
+  "features": [
+   "table",
+   "clean_digital"
+  ],
+  "source_page": 117,
+  "paddle": {
+   "cer_norm": 0.3779,
+   "wer_norm": 0.4404,
+   "latency_ms": 119505.32
+  },
+  "unlimited": {
+   "cer_norm": 0.3984,
+   "wer_norm": 0.4427,
+   "latency_ms": 114377.06,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-eia-mer-p118",
+  "language": "en",
+  "document_type": "statistics",
+  "features": [
+   "table",
+   "clean_digital"
+  ],
+  "source_page": 118,
+  "paddle": {
+   "cer_norm": 0.4777,
+   "wer_norm": 0.4062,
+   "latency_ms": 127499.2
+  },
+  "unlimited": {
+   "cer_norm": 0.427,
+   "wer_norm": 0.2589,
+   "latency_ms": 133645.33,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-eia-mer-p084",
+  "language": "en",
+  "document_type": "statistics",
+  "features": [
+   "table",
+   "clean_digital"
+  ],
+  "source_page": 84,
+  "paddle": {
+   "cer_norm": 0.3911,
+   "wer_norm": 0.4298,
+   "latency_ms": 108115.81
+  },
+  "unlimited": {
+   "cer_norm": 0.4447,
+   "wer_norm": 0.4112,
+   "latency_ms": 78651.61,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-fips-197-p016",
+  "language": "en",
+  "document_type": "standard",
+  "features": [
+   "formula",
+   "clean_digital"
+  ],
+  "source_page": 16,
+  "paddle": {
+   "cer_norm": 0.1001,
+   "wer_norm": 0.1746,
+   "latency_ms": 23593.57
+  },
+  "unlimited": {
+   "cer_norm": 0.2614,
+   "wer_norm": 0.5625,
+   "latency_ms": 23577.67,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-fips-197-p016-scan",
+  "language": "en",
+  "document_type": "standard",
+  "features": [
+   "formula",
+   "simulated_scan"
+  ],
+  "source_page": 16,
+  "paddle": {
+   "cer_norm": 0.1351,
+   "wer_norm": 0.3901,
+   "latency_ms": 21086.14
+  },
+  "unlimited": {
+   "cer_norm": 0.2697,
+   "wer_norm": 0.5905,
+   "latency_ms": 27092.11,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-fips-197-p017",
+  "language": "en",
+  "document_type": "standard",
+  "features": [
+   "formula",
+   "clean_digital"
+  ],
+  "source_page": 17,
+  "paddle": {
+   "cer_norm": 0.1118,
+   "wer_norm": 0.2744,
+   "latency_ms": 22939.35
+  },
+  "unlimited": {
+   "cer_norm": 0.4812,
+   "wer_norm": 0.8256,
+   "latency_ms": 25220.0,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-fips-197-p017-scan",
+  "language": "en",
+  "document_type": "standard",
+  "features": [
+   "formula",
+   "simulated_scan"
+  ],
+  "source_page": 17,
+  "paddle": {
+   "cer_norm": 0.1238,
+   "wer_norm": 0.3,
+   "latency_ms": 20518.43
+  },
+  "unlimited": {
+   "cer_norm": 0.4463,
+   "wer_norm": 0.8897,
+   "latency_ms": 33857.32,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-fips-197-p018",
+  "language": "en",
+  "document_type": "standard",
+  "features": [
+   "formula",
+   "clean_digital"
+  ],
+  "source_page": 18,
+  "paddle": {
+   "cer_norm": 0.2498,
+   "wer_norm": 0.4431,
+   "latency_ms": 16745.64
+  },
+  "unlimited": {
+   "cer_norm": 0.9237,
+   "wer_norm": 1.1804,
+   "latency_ms": 21744.24,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-fips-197-p018-scan",
+  "language": "en",
+  "document_type": "standard",
+  "features": [
+   "formula",
+   "simulated_scan"
+  ],
+  "source_page": 18,
+  "paddle": {
+   "cer_norm": 0.2755,
+   "wer_norm": 0.5373,
+   "latency_ms": 15340.84
+  },
+  "unlimited": {
+   "cer_norm": 0.9552,
+   "wer_norm": 1.2078,
+   "latency_ms": 27571.4,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-fips-197-p021",
+  "language": "en",
+  "document_type": "standard",
+  "features": [
+   "formula",
+   "clean_digital"
+  ],
+  "source_page": 21,
+  "paddle": {
+   "cer_norm": 0.2605,
+   "wer_norm": 0.4972,
+   "latency_ms": 26783.1
+  },
+  "unlimited": {
+   "cer_norm": 0.7971,
+   "wer_norm": 1.0472,
+   "latency_ms": 22368.88,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-fips-197-p023",
+  "language": "en",
+  "document_type": "standard",
+  "features": [
+   "formula",
+   "clean_digital"
+  ],
+  "source_page": 23,
+  "paddle": {
+   "cer_norm": 0.4161,
+   "wer_norm": 0.5951,
+   "latency_ms": 25327.95
+  },
+  "unlimited": {
+   "cer_norm": 0.958,
+   "wer_norm": 1.5024,
+   "latency_ms": 18705.92,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-fips-197-p032",
+  "language": "en",
+  "document_type": "standard",
+  "features": [
+   "formula",
+   "clean_digital"
+  ],
+  "source_page": 32,
+  "paddle": {
+   "cer_norm": 0.2659,
+   "wer_norm": 0.5261,
+   "latency_ms": 25604.63
+  },
+  "unlimited": {
+   "cer_norm": 0.5372,
+   "wer_norm": 0.9901,
+   "latency_ms": 27027.73,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-congressional-record-p002",
+  "language": "en",
+  "document_type": "parliamentary",
+  "features": [
+   "multi_column",
+   "clean_digital"
+  ],
+  "source_page": 2,
+  "paddle": {
+   "cer_norm": 0.5039,
+   "wer_norm": 0.6802,
+   "latency_ms": 93115.11
+  },
+  "unlimited": {
+   "cer_norm": 0.2828,
+   "wer_norm": 0.3497,
+   "latency_ms": 48582.48,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-congressional-record-p002-scan",
+  "language": "en",
+  "document_type": "parliamentary",
+  "features": [
+   "multi_column",
+   "simulated_scan"
+  ],
+  "source_page": 2,
+  "paddle": {
+   "cer_norm": 0.2921,
+   "wer_norm": 0.416,
+   "latency_ms": 87773.68
+  },
+  "unlimited": {
+   "cer_norm": 0.2828,
+   "wer_norm": 0.3497,
+   "latency_ms": 52676.48,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-congressional-record-p003",
+  "language": "en",
+  "document_type": "parliamentary",
+  "features": [
+   "multi_column",
+   "clean_digital"
+  ],
+  "source_page": 3,
+  "paddle": {
+   "cer_norm": 0.0387,
+   "wer_norm": 0.1122,
+   "latency_ms": 85779.32
+  },
+  "unlimited": {
+   "cer_norm": 0.0363,
+   "wer_norm": 0.051,
+   "latency_ms": 39044.61,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-congressional-record-p003-scan",
+  "language": "en",
+  "document_type": "parliamentary",
+  "features": [
+   "multi_column",
+   "simulated_scan"
+  ],
+  "source_page": 3,
+  "paddle": {
+   "cer_norm": 0.04,
+   "wer_norm": 0.1137,
+   "latency_ms": 84464.45
+  },
+  "unlimited": {
+   "cer_norm": 0.0364,
+   "wer_norm": 0.0517,
+   "latency_ms": 53614.78,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-congressional-record-p004",
+  "language": "en",
+  "document_type": "parliamentary",
+  "features": [
+   "multi_column",
+   "clean_digital"
+  ],
+  "source_page": 4,
+  "paddle": {
+   "cer_norm": 0.0656,
+   "wer_norm": 0.1205,
+   "latency_ms": 89132.07
+  },
+  "unlimited": {
+   "cer_norm": 0.0295,
+   "wer_norm": 0.045,
+   "latency_ms": 54628.76,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-congressional-record-p004-scan",
+  "language": "en",
+  "document_type": "parliamentary",
+  "features": [
+   "multi_column",
+   "simulated_scan"
+  ],
+  "source_page": 4,
+  "paddle": {
+   "cer_norm": 0.0543,
+   "wer_norm": 0.1073,
+   "latency_ms": 84971.67
+  },
+  "unlimited": {
+   "cer_norm": 0.0299,
+   "wer_norm": 0.047,
+   "latency_ms": 54237.84,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-congressional-record-p005",
+  "language": "en",
+  "document_type": "parliamentary",
+  "features": [
+   "multi_column",
+   "clean_digital"
+  ],
+  "source_page": 5,
+  "paddle": {
+   "cer_norm": 0.0355,
+   "wer_norm": 0.1082,
+   "latency_ms": 89884.23
+  },
+  "unlimited": {
+   "cer_norm": 0.0305,
+   "wer_norm": 0.0467,
+   "latency_ms": 43639.93,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-congressional-record-p008",
+  "language": "en",
+  "document_type": "parliamentary",
+  "features": [
+   "multi_column",
+   "clean_digital"
+  ],
+  "source_page": 8,
+  "paddle": {
+   "cer_norm": 0.0719,
+   "wer_norm": 0.1453,
+   "latency_ms": 98537.35
+  },
+  "unlimited": {
+   "cer_norm": 0.027,
+   "wer_norm": 0.0355,
+   "latency_ms": 46322.52,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-congressional-record-p009",
+  "language": "en",
+  "document_type": "parliamentary",
+  "features": [
+   "multi_column",
+   "clean_digital"
+  ],
+  "source_page": 9,
+  "paddle": {
+   "cer_norm": 0.5854,
+   "wer_norm": 0.7173,
+   "latency_ms": 90330.28
+  },
+  "unlimited": {
+   "cer_norm": 0.1288,
+   "wer_norm": 0.1446,
+   "latency_ms": 63338.28,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-grundgesetz-p005",
+  "language": "de",
+  "document_type": "law",
+  "features": [
+   "heading",
+   "clean_digital"
+  ],
+  "source_page": 5,
+  "paddle": {
+   "cer_norm": 0.1744,
+   "wer_norm": 0.185,
+   "latency_ms": 43136.85
+  },
+  "unlimited": {
+   "cer_norm": 0.0008,
+   "wer_norm": 0.0037,
+   "latency_ms": 27402.73,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-grundgesetz-p005-scan",
+  "language": "de",
+  "document_type": "law",
+  "features": [
+   "heading",
+   "simulated_scan"
+  ],
+  "source_page": 5,
+  "paddle": {
+   "cer_norm": 0.1744,
+   "wer_norm": 0.185,
+   "latency_ms": 36618.75
+  },
+  "unlimited": {
+   "cer_norm": 0.0013,
+   "wer_norm": 0.0075,
+   "latency_ms": 27208.62,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-grundgesetz-p007",
+  "language": "de",
+  "document_type": "law",
+  "features": [
+   "heading",
+   "clean_digital"
+  ],
+  "source_page": 7,
+  "paddle": {
+   "cer_norm": 0.0749,
+   "wer_norm": 0.0807,
+   "latency_ms": 42740.52
+  },
+  "unlimited": {
+   "cer_norm": 0.0011,
+   "wer_norm": 0.0079,
+   "latency_ms": 28957.63,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-grundgesetz-p007-scan",
+  "language": "de",
+  "document_type": "law",
+  "features": [
+   "heading",
+   "simulated_scan"
+  ],
+  "source_page": 7,
+  "paddle": {
+   "cer_norm": 0.0749,
+   "wer_norm": 0.0807,
+   "latency_ms": 34970.87
+  },
+  "unlimited": {
+   "cer_norm": 0.0016,
+   "wer_norm": 0.0059,
+   "latency_ms": 28684.53,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-grundgesetz-p009",
+  "language": "de",
+  "document_type": "law",
+  "features": [
+   "heading",
+   "clean_digital"
+  ],
+  "source_page": 9,
+  "paddle": {
+   "cer_norm": 0.0539,
+   "wer_norm": 0.0529,
+   "latency_ms": 52677.78
+  },
+  "unlimited": {
+   "cer_norm": 0.001,
+   "wer_norm": 0.006,
+   "latency_ms": 26368.54,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-grundgesetz-p009-scan",
+  "language": "de",
+  "document_type": "law",
+  "features": [
+   "heading",
+   "simulated_scan"
+  ],
+  "source_page": 9,
+  "paddle": {
+   "cer_norm": 0.0533,
+   "wer_norm": 0.0498,
+   "latency_ms": 44704.98
+  },
+  "unlimited": {
+   "cer_norm": 0.0008,
+   "wer_norm": 0.0045,
+   "latency_ms": 35035.01,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-grundgesetz-p011",
+  "language": "de",
+  "document_type": "law",
+  "features": [
+   "heading",
+   "clean_digital"
+  ],
+  "source_page": 11,
+  "paddle": {
+   "cer_norm": 0.2982,
+   "wer_norm": 0.3303,
+   "latency_ms": 38505.91
+  },
+  "unlimited": {
+   "cer_norm": 0.0009,
+   "wer_norm": 0.0046,
+   "latency_ms": 25180.06,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-grundgesetz-p013",
+  "language": "de",
+  "document_type": "law",
+  "features": [
+   "heading",
+   "clean_digital"
+  ],
+  "source_page": 13,
+  "paddle": {
+   "cer_norm": 0.2993,
+   "wer_norm": 0.315,
+   "latency_ms": 35539.48
+  },
+  "unlimited": {
+   "cer_norm": 0.002,
+   "wer_norm": 0.0095,
+   "latency_ms": 28165.09,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-grundgesetz-p015",
+  "language": "de",
+  "document_type": "law",
+  "features": [
+   "heading",
+   "clean_digital"
+  ],
+  "source_page": 15,
+  "paddle": {
+   "cer_norm": 0.4101,
+   "wer_norm": 0.4455,
+   "latency_ms": 39581.7
+  },
+  "unlimited": {
+   "cer_norm": 0.001,
+   "wer_norm": 0.0045,
+   "latency_ms": 21826.86,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-bbesg-p073",
+  "language": "de",
+  "document_type": "law",
+  "features": [
+   "table",
+   "clean_digital"
+  ],
+  "source_page": 73,
+  "paddle": {
+   "cer_norm": 0.3,
+   "wer_norm": 0.3595,
+   "latency_ms": 28279.42
+  },
+  "unlimited": {
+   "cer_norm": 0.0201,
+   "wer_norm": 0.0608,
+   "latency_ms": 29241.06,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-bbesg-p073-scan",
+  "language": "de",
+  "document_type": "law",
+  "features": [
+   "table",
+   "simulated_scan"
+  ],
+  "source_page": 73,
+  "paddle": {
+   "cer_norm": 0.5587,
+   "wer_norm": 0.6076,
+   "latency_ms": 30325.64
+  },
+  "unlimited": {
+   "cer_norm": 0.0201,
+   "wer_norm": 0.0608,
+   "latency_ms": 31775.81,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-bbesg-p077",
+  "language": "de",
+  "document_type": "law",
+  "features": [
+   "table",
+   "clean_digital"
+  ],
+  "source_page": 77,
+  "paddle": {
+   "cer_norm": 0.2458,
+   "wer_norm": 0.2988,
+   "latency_ms": 70880.0
+  },
+  "unlimited": {
+   "cer_norm": 0.076,
+   "wer_norm": 0.0996,
+   "latency_ms": 49956.56,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-bbesg-p077-scan",
+  "language": "de",
+  "document_type": "law",
+  "features": [
+   "table",
+   "simulated_scan"
+  ],
+  "source_page": 77,
+  "paddle": {
+   "cer_norm": 0.4442,
+   "wer_norm": 0.5839,
+   "latency_ms": 50506.12
+  },
+  "unlimited": {
+   "cer_norm": 0.0754,
+   "wer_norm": 0.0982,
+   "latency_ms": 48911.09,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-bbesg-p081",
+  "language": "de",
+  "document_type": "law",
+  "features": [
+   "table",
+   "clean_digital"
+  ],
+  "source_page": 81,
+  "paddle": {
+   "cer_norm": 0.6951,
+   "wer_norm": 0.6625,
+   "latency_ms": 23947.81
+  },
+  "unlimited": {
+   "cer_norm": 0.1066,
+   "wer_norm": 0.2208,
+   "latency_ms": 13947.73,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-bbesg-p081-scan",
+  "language": "de",
+  "document_type": "law",
+  "features": [
+   "table",
+   "simulated_scan"
+  ],
+  "source_page": 81,
+  "paddle": {
+   "cer_norm": 0.6958,
+   "wer_norm": 0.7035,
+   "latency_ms": 25921.88
+  },
+  "unlimited": {
+   "cer_norm": 0.0854,
+   "wer_norm": 0.1325,
+   "latency_ms": 17298.11,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-bbesg-p083",
+  "language": "de",
+  "document_type": "law",
+  "features": [
+   "table",
+   "clean_digital"
+  ],
+  "source_page": 83,
+  "paddle": {
+   "cer_norm": 0.7426,
+   "wer_norm": 0.8577,
+   "latency_ms": 27510.59
+  },
+  "unlimited": {
+   "cer_norm": 0.1172,
+   "wer_norm": 0.1799,
+   "latency_ms": 17038.0,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-bbesg-p040",
+  "language": "de",
+  "document_type": "law",
+  "features": [
+   "table",
+   "clean_digital"
+  ],
+  "source_page": 40,
+  "paddle": {
+   "cer_norm": 0.0606,
+   "wer_norm": 0.061,
+   "latency_ms": 56040.28
+  },
+  "unlimited": {
+   "cer_norm": 0.003,
+   "wer_norm": 0.0137,
+   "latency_ms": 32965.32,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-bbesg-p041",
+  "language": "de",
+  "document_type": "law",
+  "features": [
+   "table",
+   "clean_digital"
+  ],
+  "source_page": 41,
+  "paddle": {
+   "cer_norm": 0.0655,
+   "wer_norm": 0.0687,
+   "latency_ms": 47974.62
+  },
+  "unlimited": {
+   "cer_norm": 0.003,
+   "wer_norm": 0.0214,
+   "latency_ms": 29451.65,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-aregv-p016",
+  "language": "de",
+  "document_type": "regulation",
+  "features": [
+   "formula",
+   "clean_digital"
+  ],
+  "source_page": 16,
+  "paddle": {
+   "cer_norm": 0.0614,
+   "wer_norm": 0.0648,
+   "latency_ms": 56976.67
+  },
+  "unlimited": {
+   "cer_norm": 0.0035,
+   "wer_norm": 0.0144,
+   "latency_ms": 31670.9,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-aregv-p016-scan",
+  "language": "de",
+  "document_type": "regulation",
+  "features": [
+   "formula",
+   "simulated_scan"
+  ],
+  "source_page": 16,
+  "paddle": {
+   "cer_norm": 0.0618,
+   "wer_norm": 0.0634,
+   "latency_ms": 51091.19
+  },
+  "unlimited": {
+   "cer_norm": 0.0021,
+   "wer_norm": 0.0115,
+   "latency_ms": 33696.17,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-aregv-p023",
+  "language": "de",
+  "document_type": "regulation",
+  "features": [
+   "formula",
+   "clean_digital"
+  ],
+  "source_page": 23,
+  "paddle": {
+   "cer_norm": 0.3069,
+   "wer_norm": 0.3617,
+   "latency_ms": 50706.17
+  },
+  "unlimited": {
+   "cer_norm": 0.0013,
+   "wer_norm": 0.0072,
+   "latency_ms": 27714.52,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-aregv-p023-scan",
+  "language": "de",
+  "document_type": "regulation",
+  "features": [
+   "formula",
+   "simulated_scan"
+  ],
+  "source_page": 23,
+  "paddle": {
+   "cer_norm": 0.3069,
+   "wer_norm": 0.3602,
+   "latency_ms": 41873.21
+  },
+  "unlimited": {
+   "cer_norm": 0.0016,
+   "wer_norm": 0.0086,
+   "latency_ms": 42886.42,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-aregv-p024",
+  "language": "de",
+  "document_type": "regulation",
+  "features": [
+   "formula",
+   "clean_digital"
+  ],
+  "source_page": 24,
+  "paddle": {
+   "cer_norm": 0.0436,
+   "wer_norm": 0.0429,
+   "latency_ms": 55082.66
+  },
+  "unlimited": {
+   "cer_norm": 0.0012,
+   "wer_norm": 0.0078,
+   "latency_ms": 30462.87,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-aregv-p024-scan",
+  "language": "de",
+  "document_type": "regulation",
+  "features": [
+   "formula",
+   "simulated_scan"
+  ],
+  "source_page": 24,
+  "paddle": {
+   "cer_norm": 0.0442,
+   "wer_norm": 0.0455,
+   "latency_ms": 45564.5
+  },
+  "unlimited": {
+   "cer_norm": 0.0012,
+   "wer_norm": 0.0065,
+   "latency_ms": 34449.58,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-aregv-p026",
+  "language": "de",
+  "document_type": "regulation",
+  "features": [
+   "formula",
+   "clean_digital"
+  ],
+  "source_page": 26,
+  "paddle": {
+   "cer_norm": 0.1697,
+   "wer_norm": 0.1798,
+   "latency_ms": 38562.29
+  },
+  "unlimited": {
+   "cer_norm": 0.2741,
+   "wer_norm": 0.2775,
+   "latency_ms": 40444.92,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-aregv-p028",
+  "language": "de",
+  "document_type": "regulation",
+  "features": [
+   "formula",
+   "clean_digital"
+  ],
+  "source_page": 28,
+  "paddle": {
+   "cer_norm": 0.1157,
+   "wer_norm": 0.1173,
+   "latency_ms": 30436.93
+  },
+  "unlimited": {
+   "cer_norm": 0.3426,
+   "wer_norm": 0.346,
+   "latency_ms": 50122.47,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-aregv-p029",
+  "language": "de",
+  "document_type": "regulation",
+  "features": [
+   "formula",
+   "clean_digital"
+  ],
+  "source_page": 29,
+  "paddle": {
+   "cer_norm": 0.1355,
+   "wer_norm": 0.1291,
+   "latency_ms": 44931.17
+  },
+  "unlimited": {
+   "cer_norm": 0.0131,
+   "wer_norm": 0.0591,
+   "latency_ms": 44491.75,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-bundestag-plenar-p010",
+  "language": "de",
+  "document_type": "parliamentary",
+  "features": [
+   "multi_column",
+   "clean_digital"
+  ],
+  "source_page": 10,
+  "paddle": {
+   "cer_norm": 0.0499,
+   "wer_norm": 0.0938,
+   "latency_ms": 50101.41
+  },
+  "unlimited": {
+   "cer_norm": 0.0011,
+   "wer_norm": 0.003,
+   "latency_ms": 38827.3,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-bundestag-plenar-p010-scan",
+  "language": "de",
+  "document_type": "parliamentary",
+  "features": [
+   "multi_column",
+   "simulated_scan"
+  ],
+  "source_page": 10,
+  "paddle": {
+   "cer_norm": 0.052,
+   "wer_norm": 0.0997,
+   "latency_ms": 39409.65
+  },
+  "unlimited": {
+   "cer_norm": 0.0013,
+   "wer_norm": 0.0045,
+   "latency_ms": 40989.82,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-bundestag-plenar-p020",
+  "language": "de",
+  "document_type": "parliamentary",
+  "features": [
+   "multi_column",
+   "clean_digital"
+  ],
+  "source_page": 20,
+  "paddle": {
+   "cer_norm": 0.2246,
+   "wer_norm": 0.2904,
+   "latency_ms": 48032.74
+  },
+  "unlimited": {
+   "cer_norm": 0.1727,
+   "wer_norm": 0.168,
+   "latency_ms": 39659.06,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-bundestag-plenar-p020-scan",
+  "language": "de",
+  "document_type": "parliamentary",
+  "features": [
+   "multi_column",
+   "simulated_scan"
+  ],
+  "source_page": 20,
+  "paddle": {
+   "cer_norm": 0.2271,
+   "wer_norm": 0.2951,
+   "latency_ms": 36991.07
+  },
+  "unlimited": {
+   "cer_norm": 0.1746,
+   "wer_norm": 0.1758,
+   "latency_ms": 43315.16,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-bundestag-plenar-p030",
+  "language": "de",
+  "document_type": "parliamentary",
+  "features": [
+   "multi_column",
+   "clean_digital"
+  ],
+  "source_page": 30,
+  "paddle": {
+   "cer_norm": 0.0504,
+   "wer_norm": 0.1192,
+   "latency_ms": 49033.03
+  },
+  "unlimited": {
+   "cer_norm": 0.0037,
+   "wer_norm": 0.0137,
+   "latency_ms": 40768.46,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-bundestag-plenar-p030-scan",
+  "language": "de",
+  "document_type": "parliamentary",
+  "features": [
+   "multi_column",
+   "simulated_scan"
+  ],
+  "source_page": 30,
+  "paddle": {
+   "cer_norm": 0.0523,
+   "wer_norm": 0.1219,
+   "latency_ms": 41180.9
+  },
+  "unlimited": {
+   "cer_norm": 0.0031,
+   "wer_norm": 0.011,
+   "latency_ms": 36353.11,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-bundestag-plenar-p040",
+  "language": "de",
+  "document_type": "parliamentary",
+  "features": [
+   "multi_column",
+   "clean_digital"
+  ],
+  "source_page": 40,
+  "paddle": {
+   "cer_norm": 0.0477,
+   "wer_norm": 0.117,
+   "latency_ms": 55973.48
+  },
+  "unlimited": {
+   "cer_norm": 0.0043,
+   "wer_norm": 0.0156,
+   "latency_ms": 33048.28,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-bundestag-plenar-p050",
+  "language": "de",
+  "document_type": "parliamentary",
+  "features": [
+   "multi_column",
+   "clean_digital"
+  ],
+  "source_page": 50,
+  "paddle": {
+   "cer_norm": 0.0473,
+   "wer_norm": 0.0978,
+   "latency_ms": 51889.36
+  },
+  "unlimited": {
+   "cer_norm": 0.0947,
+   "wer_norm": 0.103,
+   "latency_ms": 34623.78,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "de-bundestag-plenar-p060",
+  "language": "de",
+  "document_type": "parliamentary",
+  "features": [
+   "multi_column",
+   "clean_digital"
+  ],
+  "source_page": 60,
+  "paddle": {
+   "cer_norm": 0.0456,
+   "wer_norm": 0.1143,
+   "latency_ms": 55749.87
+  },
+  "unlimited": {
+   "cer_norm": 0.0027,
+   "wer_norm": 0.0091,
+   "latency_ms": 38079.72,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-nist-800-63b-p025",
+  "language": "en",
+  "document_type": "standard",
+  "features": [
+   "heading",
+   "clean_digital"
+  ],
+  "source_page": 25,
+  "paddle": {
+   "cer_norm": 0.0866,
+   "wer_norm": 0.0837,
+   "latency_ms": 35550.05
+  },
+  "unlimited": {
+   "cer_norm": 0.031,
+   "wer_norm": 0.0272,
+   "latency_ms": 19022.99,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-nist-800-63b-p025-scan",
+  "language": "en",
+  "document_type": "standard",
+  "features": [
+   "heading",
+   "simulated_scan"
+  ],
+  "source_page": 25,
+  "paddle": {
+   "cer_norm": 0.0768,
+   "wer_norm": 0.0732,
+   "latency_ms": 29455.64
+  },
+  "unlimited": {
+   "cer_norm": 0.079,
+   "wer_norm": 0.0711,
+   "latency_ms": 22998.39,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-nist-800-63b-p028",
+  "language": "en",
+  "document_type": "standard",
+  "features": [
+   "heading",
+   "clean_digital"
+  ],
+  "source_page": 28,
+  "paddle": {
+   "cer_norm": 0.0818,
+   "wer_norm": 0.0707,
+   "latency_ms": 37406.35
+  },
+  "unlimited": {
+   "cer_norm": 0.0593,
+   "wer_norm": 0.0525,
+   "latency_ms": 17947.9,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-nist-800-63b-p028-scan",
+  "language": "en",
+  "document_type": "standard",
+  "features": [
+   "heading",
+   "simulated_scan"
+  ],
+  "source_page": 28,
+  "paddle": {
+   "cer_norm": 0.0725,
+   "wer_norm": 0.0586,
+   "latency_ms": 30380.04
+  },
+  "unlimited": {
+   "cer_norm": 0.0732,
+   "wer_norm": 0.0848,
+   "latency_ms": 23955.48,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-nist-800-63b-p031",
+  "language": "en",
+  "document_type": "standard",
+  "features": [
+   "heading",
+   "clean_digital"
+  ],
+  "source_page": 31,
+  "paddle": {
+   "cer_norm": 0.0886,
+   "wer_norm": 0.0754,
+   "latency_ms": 35287.27
+  },
+  "unlimited": {
+   "cer_norm": 0.0612,
+   "wer_norm": 0.0517,
+   "latency_ms": 18020.75,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-nist-800-63b-p031-scan",
+  "language": "en",
+  "document_type": "standard",
+  "features": [
+   "heading",
+   "simulated_scan"
+  ],
+  "source_page": 31,
+  "paddle": {
+   "cer_norm": 0.0771,
+   "wer_norm": 0.0539,
+   "latency_ms": 29527.11
+  },
+  "unlimited": {
+   "cer_norm": 0.0499,
+   "wer_norm": 0.0474,
+   "latency_ms": 19693.74,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-nist-800-63b-p034",
+  "language": "en",
+  "document_type": "standard",
+  "features": [
+   "heading",
+   "clean_digital"
+  ],
+  "source_page": 34,
+  "paddle": {
+   "cer_norm": 0.0816,
+   "wer_norm": 0.0708,
+   "latency_ms": 33477.11
+  },
+  "unlimited": {
+   "cer_norm": 0.0289,
+   "wer_norm": 0.0221,
+   "latency_ms": 17783.39,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-nist-800-63b-p037",
+  "language": "en",
+  "document_type": "standard",
+  "features": [
+   "heading",
+   "clean_digital"
+  ],
+  "source_page": 37,
+  "paddle": {
+   "cer_norm": 0.0902,
+   "wer_norm": 0.0872,
+   "latency_ms": 32763.72
+  },
+  "unlimited": {
+   "cer_norm": 0.0352,
+   "wer_norm": 0.039,
+   "latency_ms": 16261.07,
+   "degenerate": false,
+   "truncated": false
+  }
+ },
+ {
+  "id": "en-nist-800-63b-p040",
+  "language": "en",
+  "document_type": "standard",
+  "features": [
+   "heading",
+   "clean_digital"
+  ],
+  "source_page": 40,
+  "paddle": {
+   "cer_norm": 0.1959,
+   "wer_norm": 0.1513,
+   "latency_ms": 32688.64
+  },
+  "unlimited": {
+   "cer_norm": 0.0868,
+   "wer_norm": 0.068,
+   "latency_ms": 18854.0,
+   "degenerate": false,
+   "truncated": false
+  }
+ }
+]

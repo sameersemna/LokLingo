@@ -1,6 +1,7 @@
 # Step 5/7 — Quality Smoke Evaluation
 
-Status: synthetic smoke test complete; real-corpus gate remains open.
+Status: synthetic smoke test complete; English/German real-corpus gate passed
+(2026-11-04, see [`real-corpus-eval.md`](real-corpus-eval.md)); other languages remain open.
 
 ## Corpus
 
