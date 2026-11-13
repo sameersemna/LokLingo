@@ -1,68 +1,139 @@
-# --- OS / IDE ---
-.DS_Store
-.venv/
-.qodo/
-.vscode/
-.idea/
-.pytest_cache/
-*.swp
+# =============================================================================
+# LokLingo - repository root .gitignore
+#
+# Stack: Go/Fiber backend - React 19 + Vite frontend - Python OCR services
+#        (ocr-service, ocr-vlm) - Playwright E2E - Docker Compose -
+#        governance and OCR-evaluation artifacts.
+#
+# Conventions:
+#   /prefix   -> anchored to the repository root
+#   /suffix   -> directory only
+#   !prefix   -> re-include; must come AFTER the rule it overrides
+# =============================================================================
 
-# --- Environment / Secrets ---
+# --- Environment & secrets -----------------------------------------------
+# All real env files stay local. Committed templates are re-included below:
+#   .env.example              -> committed reference for any deployment
+#   .env.development.example  -> committed dev/CI defaults (no real secrets)
+#   .env.production           -> local placeholder template, stays ignored
 .env
-.env.local
-.env.*.local
-.env.development
-.env.production
+.env.*
+!.env.example
+!.env.*.example
+*.local
 # Local backups may contain secrets
-.backups/
+/.backups/
 *.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.jks
+*.keystore
+credentials.json
+service-account*.json
 
-# --- Go (Backend) ---
-# Binaries and test binaries
-bin/
+# --- AI assistant / agent tooling (local machine state) -------------------
+# Shared agent guidance lives in AGENTS.md, .agentrules, and .github/skills.
+/.claude/*
+!/.claude/settings.json
+/.qodo/
+# Kilo Code workspace: only the shared plans are versioned
+/.kilo/*
+!/.kilo/plans/
+
+# --- IDE / editor --------------------------------------------------------
+.vscode/*
+!/.vscode/settings.json
+!/.vscode/extensions.json
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+
+# --- OS ------------------------------------------------------------------
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# --- Dependencies --------------------------------------------------------
+node_modules/
+.pnpm-store/
+vendor/
+.venv/
+venv/
+*.egg-info/
+
+# --- Build output --------------------------------------------------------
+/frontend/dist/
+/frontend/dist-ssr/
+/backend/bin/
+/backend/coverage.out
+*.tsbuildinfo
 *.exe
 *.exe~
 *.dll
-*.so
 *.dylib
+*.so
 *.test
 __debug_bin
 
-# Dependency directories
-vendor/
-
-# --- TypeScript/React (Frontend) ---
-# Dependencies
-node_modules/
-.pnp
-.pnp.js
-
-# Production / Build
-dist/
-build/
-out/
-
-# Testing
-coverage/
-
-# --- Tools ---
-# Docker
-.docker/
-
-# Logs
+# --- Logs ----------------------------------------------------------------
 *.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
 
-PROJECT_OVERVIEW.md
+# --- Caches --------------------------------------------------------------
+.cache/
+.eslintcache
+.stylelintcache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+
+# --- Test & coverage output ----------------------------------------------
+/coverage/
+/frontend/coverage/
+htmlcov/
+.coverage
+/e2e/playwright-report/
+/e2e/test-results/
+/e2e/blob-report/
+/.playwright/
+# Playwright visual baselines ARE versioned
+# (e2e/tests/visual-regression.spec.ts-snapshots/), but its failure
+# artifacts are not:
+/e2e/tests/**/*-actual.png
+/e2e/tests/**/*-diff.png
+
+# --- Project-specific ----------------------------------------------------
+# Locally regenerated overview (intentionally not in history)
+/PROJECT_OVERVIEW.md
+
+# Scratch PR notes; NOTES.prs is the shared, versioned log
 *.prs
 !NOTES.prs
-__pycache__
-e2e/playwright-report/
-e2e/test-results/
-e2e/tests/*-snapshots/
-ocr-service/__pycache__/
-ocr-service/eval-data/
-ocr-vlm/__pycache__/
-ocr-vlm/models/
+
+# Incident bundles written by guide/governance/create-incident-bundle.sh
+/guide/incidents/*
+
+# Reports emitted into the working tree by GitHub Actions
+/governance-*-report.txt
+/guide/reliability-smoke-report.json
+/guide/provider-policy-snapshot.json
+
+# OCR evaluation corpora. Provenance, manifest, and tooling are versioned;
+# the page images, PDFs, and reference text are not.
+/ocr-service/eval-data/*
+!/ocr-service/eval-data/SOURCES.md
+!/ocr-service/eval-data/manifest.json
+!/ocr-service/eval-data/tools/

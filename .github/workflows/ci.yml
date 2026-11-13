@@ -106,7 +106,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Start compose stack
         run: |
-          cp .env.development .env
+          cp .env.development.example .env
           docker compose -f docker-compose.yml -f docker-compose.dev.yml -f docker-compose.ci.yml up -d --build
       - name: Run smoke test
         run: sh guide/smoke-dev.sh
@@ -124,7 +124,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Validate observability compose overlay
         run: |
-          cp .env.development .env
+          cp .env.development.example .env
           docker compose -f docker-compose.yml -f docker-compose.dev.yml -f docker-compose.observability.yml config
       - name: Validate observability smoke script syntax
         run: sh -n guide/smoke-observability.sh
@@ -197,7 +197,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Start compose stack
         run: |
-          if [ -f .env.development ]; then cp .env.development .env; else cp .env.example .env; fi
+          cp .env.development.example .env
           docker compose -f docker-compose.yml -f docker-compose.dev.yml -f docker-compose.ci.yml up -d --build
       - name: Wait for backend health
         run: |

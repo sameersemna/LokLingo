@@ -42,7 +42,7 @@ jobs:
 
       - name: Start compose stack
         run: |
-          if [ -f .env.development ]; then cp .env.development .env; else cp .env.example .env; fi
+          cp .env.development.example .env
           docker compose -f docker-compose.yml -f docker-compose.dev.yml -f docker-compose.ci.yml up -d --build
 
       - name: Wait for backend health
@@ -99,7 +99,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: playwright-visual-snapshots
-          path: e2e/tests/visual-regression-snapshots/
+          path: e2e/tests/visual-regression.spec.ts-snapshots/
           retention-days: 14
           if-no-files-found: ignore
 

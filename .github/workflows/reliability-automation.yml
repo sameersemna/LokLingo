@@ -35,7 +35,7 @@ jobs:
             reliability-provider-baseline-${{ github.ref_name }}-
       - name: Start compose stack
         run: |
-          cp .env.development .env
+          cp .env.development.example .env
           docker compose -f docker-compose.yml -f docker-compose.dev.yml -f docker-compose.ci.yml up -d --build
       - name: Run reliability smoke suite
         run: |

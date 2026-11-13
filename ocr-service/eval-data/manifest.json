@@ -1,0 +1,1082 @@
+[
+ {
+  "id": "en-nist-800-63b-p025",
+  "pages": [
+   "en/en-nist-800-63b-p025.png"
+  ],
+  "features": [
+   "heading",
+   "clean_digital"
+  ],
+  "language": "en",
+  "document_type": "standard",
+  "source": "en-nist-800-63b.pdf",
+  "source_page": 25,
+  "reference": "en/en-nist-800-63b-p025.txt"
+ },
+ {
+  "id": "en-nist-800-63b-p025-scan",
+  "pages": [
+   "en/en-nist-800-63b-p025-scan.jpg"
+  ],
+  "features": [
+   "heading",
+   "simulated_scan"
+  ],
+  "language": "en",
+  "document_type": "standard",
+  "source": "en-nist-800-63b.pdf",
+  "source_page": 25,
+  "reference": "en/en-nist-800-63b-p025.txt"
+ },
+ {
+  "id": "en-nist-800-63b-p028",
+  "pages": [
+   "en/en-nist-800-63b-p028.png"
+  ],
+  "features": [
+   "heading",
+   "clean_digital"
+  ],
+  "language": "en",
+  "document_type": "standard",
+  "source": "en-nist-800-63b.pdf",
+  "source_page": 28,
+  "reference": "en/en-nist-800-63b-p028.txt"
+ },
+ {
+  "id": "en-nist-800-63b-p028-scan",
+  "pages": [
+   "en/en-nist-800-63b-p028-scan.jpg"
+  ],
+  "features": [
+   "heading",
+   "simulated_scan"
+  ],
+  "language": "en",
+  "document_type": "standard",
+  "source": "en-nist-800-63b.pdf",
+  "source_page": 28,
+  "reference": "en/en-nist-800-63b-p028.txt"
+ },
+ {
+  "id": "en-nist-800-63b-p031",
+  "pages": [
+   "en/en-nist-800-63b-p031.png"
+  ],
+  "features": [
+   "heading",
+   "clean_digital"
+  ],
+  "language": "en",
+  "document_type": "standard",
+  "source": "en-nist-800-63b.pdf",
+  "source_page": 31,
+  "reference": "en/en-nist-800-63b-p031.txt"
+ },
+ {
+  "id": "en-nist-800-63b-p031-scan",
+  "pages": [
+   "en/en-nist-800-63b-p031-scan.jpg"
+  ],
+  "features": [
+   "heading",
+   "simulated_scan"
+  ],
+  "language": "en",
+  "document_type": "standard",
+  "source": "en-nist-800-63b.pdf",
+  "source_page": 31,
+  "reference": "en/en-nist-800-63b-p031.txt"
+ },
+ {
+  "id": "en-nist-800-63b-p034",
+  "pages": [
+   "en/en-nist-800-63b-p034.png"
+  ],
+  "features": [
+   "heading",
+   "clean_digital"
+  ],
+  "language": "en",
+  "document_type": "standard",
+  "source": "en-nist-800-63b.pdf",
+  "source_page": 34,
+  "reference": "en/en-nist-800-63b-p034.txt"
+ },
+ {
+  "id": "en-nist-800-63b-p037",
+  "pages": [
+   "en/en-nist-800-63b-p037.png"
+  ],
+  "features": [
+   "heading",
+   "clean_digital"
+  ],
+  "language": "en",
+  "document_type": "standard",
+  "source": "en-nist-800-63b.pdf",
+  "source_page": 37,
+  "reference": "en/en-nist-800-63b-p037.txt"
+ },
+ {
+  "id": "en-nist-800-63b-p040",
+  "pages": [
+   "en/en-nist-800-63b-p040.png"
+  ],
+  "features": [
+   "heading",
+   "clean_digital"
+  ],
+  "language": "en",
+  "document_type": "standard",
+  "source": "en-nist-800-63b.pdf",
+  "source_page": 40,
+  "reference": "en/en-nist-800-63b-p040.txt"
+ },
+ {
+  "id": "en-eia-mer-p081",
+  "pages": [
+   "en/en-eia-mer-p081.png"
+  ],
+  "features": [
+   "table",
+   "clean_digital"
+  ],
+  "language": "en",
+  "document_type": "statistics",
+  "source": "en-eia-mer.pdf",
+  "source_page": 81,
+  "reference": "en/en-eia-mer-p081.txt"
+ },
+ {
+  "id": "en-eia-mer-p081-scan",
+  "pages": [
+   "en/en-eia-mer-p081-scan.jpg"
+  ],
+  "features": [
+   "table",
+   "simulated_scan"
+  ],
+  "language": "en",
+  "document_type": "statistics",
+  "source": "en-eia-mer.pdf",
+  "source_page": 81,
+  "reference": "en/en-eia-mer-p081.txt"
+ },
+ {
+  "id": "en-eia-mer-p082",
+  "pages": [
+   "en/en-eia-mer-p082.png"
+  ],
+  "features": [
+   "table",
+   "clean_digital"
+  ],
+  "language": "en",
+  "document_type": "statistics",
+  "source": "en-eia-mer.pdf",
+  "source_page": 82,
+  "reference": "en/en-eia-mer-p082.txt"
+ },
+ {
+  "id": "en-eia-mer-p082-scan",
+  "pages": [
+   "en/en-eia-mer-p082-scan.jpg"
+  ],
+  "features": [
+   "table",
+   "simulated_scan"
+  ],
+  "language": "en",
+  "document_type": "statistics",
+  "source": "en-eia-mer.pdf",
+  "source_page": 82,
+  "reference": "en/en-eia-mer-p082.txt"
+ },
+ {
+  "id": "en-eia-mer-p095",
+  "pages": [
+   "en/en-eia-mer-p095.png"
+  ],
+  "features": [
+   "table",
+   "clean_digital"
+  ],
+  "language": "en",
+  "document_type": "statistics",
+  "source": "en-eia-mer.pdf",
+  "source_page": 95,
+  "reference": "en/en-eia-mer-p095.txt"
+ },
+ {
+  "id": "en-eia-mer-p095-scan",
+  "pages": [
+   "en/en-eia-mer-p095-scan.jpg"
+  ],
+  "features": [
+   "table",
+   "simulated_scan"
+  ],
+  "language": "en",
+  "document_type": "statistics",
+  "source": "en-eia-mer.pdf",
+  "source_page": 95,
+  "reference": "en/en-eia-mer-p095.txt"
+ },
+ {
+  "id": "en-eia-mer-p117",
+  "pages": [
+   "en/en-eia-mer-p117.png"
+  ],
+  "features": [
+   "table",
+   "clean_digital"
+  ],
+  "language": "en",
+  "document_type": "statistics",
+  "source": "en-eia-mer.pdf",
+  "source_page": 117,
+  "reference": "en/en-eia-mer-p117.txt"
+ },
+ {
+  "id": "en-eia-mer-p118",
+  "pages": [
+   "en/en-eia-mer-p118.png"
+  ],
+  "features": [
+   "table",
+   "clean_digital"
+  ],
+  "language": "en",
+  "document_type": "statistics",
+  "source": "en-eia-mer.pdf",
+  "source_page": 118,
+  "reference": "en/en-eia-mer-p118.txt"
+ },
+ {
+  "id": "en-eia-mer-p084",
+  "pages": [
+   "en/en-eia-mer-p084.png"
+  ],
+  "features": [
+   "table",
+   "clean_digital"
+  ],
+  "language": "en",
+  "document_type": "statistics",
+  "source": "en-eia-mer.pdf",
+  "source_page": 84,
+  "reference": "en/en-eia-mer-p084.txt"
+ },
+ {
+  "id": "en-fips-197-p016",
+  "pages": [
+   "en/en-fips-197-p016.png"
+  ],
+  "features": [
+   "formula",
+   "clean_digital"
+  ],
+  "language": "en",
+  "document_type": "standard",
+  "source": "en-fips-197.pdf",
+  "source_page": 16,
+  "reference": "en/en-fips-197-p016.txt"
+ },
+ {
+  "id": "en-fips-197-p016-scan",
+  "pages": [
+   "en/en-fips-197-p016-scan.jpg"
+  ],
+  "features": [
+   "formula",
+   "simulated_scan"
+  ],
+  "language": "en",
+  "document_type": "standard",
+  "source": "en-fips-197.pdf",
+  "source_page": 16,
+  "reference": "en/en-fips-197-p016.txt"
+ },
+ {
+  "id": "en-fips-197-p017",
+  "pages": [
+   "en/en-fips-197-p017.png"
+  ],
+  "features": [
+   "formula",
+   "clean_digital"
+  ],
+  "language": "en",
+  "document_type": "standard",
+  "source": "en-fips-197.pdf",
+  "source_page": 17,
+  "reference": "en/en-fips-197-p017.txt"
+ },
+ {
+  "id": "en-fips-197-p017-scan",
+  "pages": [
+   "en/en-fips-197-p017-scan.jpg"
+  ],
+  "features": [
+   "formula",
+   "simulated_scan"
+  ],
+  "language": "en",
+  "document_type": "standard",
+  "source": "en-fips-197.pdf",
+  "source_page": 17,
+  "reference": "en/en-fips-197-p017.txt"
+ },
+ {
+  "id": "en-fips-197-p018",
+  "pages": [
+   "en/en-fips-197-p018.png"
+  ],
+  "features": [
+   "formula",
+   "clean_digital"
+  ],
+  "language": "en",
+  "document_type": "standard",
+  "source": "en-fips-197.pdf",
+  "source_page": 18,
+  "reference": "en/en-fips-197-p018.txt"
+ },
+ {
+  "id": "en-fips-197-p018-scan",
+  "pages": [
+   "en/en-fips-197-p018-scan.jpg"
+  ],
+  "features": [
+   "formula",
+   "simulated_scan"
+  ],
+  "language": "en",
+  "document_type": "standard",
+  "source": "en-fips-197.pdf",
+  "source_page": 18,
+  "reference": "en/en-fips-197-p018.txt"
+ },
+ {
+  "id": "en-fips-197-p021",
+  "pages": [
+   "en/en-fips-197-p021.png"
+  ],
+  "features": [
+   "formula",
+   "clean_digital"
+  ],
+  "language": "en",
+  "document_type": "standard",
+  "source": "en-fips-197.pdf",
+  "source_page": 21,
+  "reference": "en/en-fips-197-p021.txt"
+ },
+ {
+  "id": "en-fips-197-p023",
+  "pages": [
+   "en/en-fips-197-p023.png"
+  ],
+  "features": [
+   "formula",
+   "clean_digital"
+  ],
+  "language": "en",
+  "document_type": "standard",
+  "source": "en-fips-197.pdf",
+  "source_page": 23,
+  "reference": "en/en-fips-197-p023.txt"
+ },
+ {
+  "id": "en-fips-197-p032",
+  "pages": [
+   "en/en-fips-197-p032.png"
+  ],
+  "features": [
+   "formula",
+   "clean_digital"
+  ],
+  "language": "en",
+  "document_type": "standard",
+  "source": "en-fips-197.pdf",
+  "source_page": 32,
+  "reference": "en/en-fips-197-p032.txt"
+ },
+ {
+  "id": "en-congressional-record-p002",
+  "pages": [
+   "en/en-congressional-record-p002.png"
+  ],
+  "features": [
+   "multi_column",
+   "clean_digital"
+  ],
+  "language": "en",
+  "document_type": "parliamentary",
+  "source": "en-congressional-record.pdf",
+  "source_page": 2,
+  "reference": "en/en-congressional-record-p002.txt"
+ },
+ {
+  "id": "en-congressional-record-p002-scan",
+  "pages": [
+   "en/en-congressional-record-p002-scan.jpg"
+  ],
+  "features": [
+   "multi_column",
+   "simulated_scan"
+  ],
+  "language": "en",
+  "document_type": "parliamentary",
+  "source": "en-congressional-record.pdf",
+  "source_page": 2,
+  "reference": "en/en-congressional-record-p002.txt"
+ },
+ {
+  "id": "en-congressional-record-p003",
+  "pages": [
+   "en/en-congressional-record-p003.png"
+  ],
+  "features": [
+   "multi_column",
+   "clean_digital"
+  ],
+  "language": "en",
+  "document_type": "parliamentary",
+  "source": "en-congressional-record.pdf",
+  "source_page": 3,
+  "reference": "en/en-congressional-record-p003.txt"
+ },
+ {
+  "id": "en-congressional-record-p003-scan",
+  "pages": [
+   "en/en-congressional-record-p003-scan.jpg"
+  ],
+  "features": [
+   "multi_column",
+   "simulated_scan"
+  ],
+  "language": "en",
+  "document_type": "parliamentary",
+  "source": "en-congressional-record.pdf",
+  "source_page": 3,
+  "reference": "en/en-congressional-record-p003.txt"
+ },
+ {
+  "id": "en-congressional-record-p004",
+  "pages": [
+   "en/en-congressional-record-p004.png"
+  ],
+  "features": [
+   "multi_column",
+   "clean_digital"
+  ],
+  "language": "en",
+  "document_type": "parliamentary",
+  "source": "en-congressional-record.pdf",
+  "source_page": 4,
+  "reference": "en/en-congressional-record-p004.txt"
+ },
+ {
+  "id": "en-congressional-record-p004-scan",
+  "pages": [
+   "en/en-congressional-record-p004-scan.jpg"
+  ],
+  "features": [
+   "multi_column",
+   "simulated_scan"
+  ],
+  "language": "en",
+  "document_type": "parliamentary",
+  "source": "en-congressional-record.pdf",
+  "source_page": 4,
+  "reference": "en/en-congressional-record-p004.txt"
+ },
+ {
+  "id": "en-congressional-record-p005",
+  "pages": [
+   "en/en-congressional-record-p005.png"
+  ],
+  "features": [
+   "multi_column",
+   "clean_digital"
+  ],
+  "language": "en",
+  "document_type": "parliamentary",
+  "source": "en-congressional-record.pdf",
+  "source_page": 5,
+  "reference": "en/en-congressional-record-p005.txt"
+ },
+ {
+  "id": "en-congressional-record-p008",
+  "pages": [
+   "en/en-congressional-record-p008.png"
+  ],
+  "features": [
+   "multi_column",
+   "clean_digital"
+  ],
+  "language": "en",
+  "document_type": "parliamentary",
+  "source": "en-congressional-record.pdf",
+  "source_page": 8,
+  "reference": "en/en-congressional-record-p008.txt"
+ },
+ {
+  "id": "en-congressional-record-p009",
+  "pages": [
+   "en/en-congressional-record-p009.png"
+  ],
+  "features": [
+   "multi_column",
+   "clean_digital"
+  ],
+  "language": "en",
+  "document_type": "parliamentary",
+  "source": "en-congressional-record.pdf",
+  "source_page": 9,
+  "reference": "en/en-congressional-record-p009.txt"
+ },
+ {
+  "id": "de-grundgesetz-p005",
+  "pages": [
+   "de/de-grundgesetz-p005.png"
+  ],
+  "features": [
+   "heading",
+   "clean_digital"
+  ],
+  "language": "de",
+  "document_type": "law",
+  "source": "de-grundgesetz.pdf",
+  "source_page": 5,
+  "reference": "de/de-grundgesetz-p005.txt"
+ },
+ {
+  "id": "de-grundgesetz-p005-scan",
+  "pages": [
+   "de/de-grundgesetz-p005-scan.jpg"
+  ],
+  "features": [
+   "heading",
+   "simulated_scan"
+  ],
+  "language": "de",
+  "document_type": "law",
+  "source": "de-grundgesetz.pdf",
+  "source_page": 5,
+  "reference": "de/de-grundgesetz-p005.txt"
+ },
+ {
+  "id": "de-grundgesetz-p007",
+  "pages": [
+   "de/de-grundgesetz-p007.png"
+  ],
+  "features": [
+   "heading",
+   "clean_digital"
+  ],
+  "language": "de",
+  "document_type": "law",
+  "source": "de-grundgesetz.pdf",
+  "source_page": 7,
+  "reference": "de/de-grundgesetz-p007.txt"
+ },
+ {
+  "id": "de-grundgesetz-p007-scan",
+  "pages": [
+   "de/de-grundgesetz-p007-scan.jpg"
+  ],
+  "features": [
+   "heading",
+   "simulated_scan"
+  ],
+  "language": "de",
+  "document_type": "law",
+  "source": "de-grundgesetz.pdf",
+  "source_page": 7,
+  "reference": "de/de-grundgesetz-p007.txt"
+ },
+ {
+  "id": "de-grundgesetz-p009",
+  "pages": [
+   "de/de-grundgesetz-p009.png"
+  ],
+  "features": [
+   "heading",
+   "clean_digital"
+  ],
+  "language": "de",
+  "document_type": "law",
+  "source": "de-grundgesetz.pdf",
+  "source_page": 9,
+  "reference": "de/de-grundgesetz-p009.txt"
+ },
+ {
+  "id": "de-grundgesetz-p009-scan",
+  "pages": [
+   "de/de-grundgesetz-p009-scan.jpg"
+  ],
+  "features": [
+   "heading",
+   "simulated_scan"
+  ],
+  "language": "de",
+  "document_type": "law",
+  "source": "de-grundgesetz.pdf",
+  "source_page": 9,
+  "reference": "de/de-grundgesetz-p009.txt"
+ },
+ {
+  "id": "de-grundgesetz-p011",
+  "pages": [
+   "de/de-grundgesetz-p011.png"
+  ],
+  "features": [
+   "heading",
+   "clean_digital"
+  ],
+  "language": "de",
+  "document_type": "law",
+  "source": "de-grundgesetz.pdf",
+  "source_page": 11,
+  "reference": "de/de-grundgesetz-p011.txt"
+ },
+ {
+  "id": "de-grundgesetz-p013",
+  "pages": [
+   "de/de-grundgesetz-p013.png"
+  ],
+  "features": [
+   "heading",
+   "clean_digital"
+  ],
+  "language": "de",
+  "document_type": "law",
+  "source": "de-grundgesetz.pdf",
+  "source_page": 13,
+  "reference": "de/de-grundgesetz-p013.txt"
+ },
+ {
+  "id": "de-grundgesetz-p015",
+  "pages": [
+   "de/de-grundgesetz-p015.png"
+  ],
+  "features": [
+   "heading",
+   "clean_digital"
+  ],
+  "language": "de",
+  "document_type": "law",
+  "source": "de-grundgesetz.pdf",
+  "source_page": 15,
+  "reference": "de/de-grundgesetz-p015.txt"
+ },
+ {
+  "id": "de-bbesg-p073",
+  "pages": [
+   "de/de-bbesg-p073.png"
+  ],
+  "features": [
+   "table",
+   "clean_digital"
+  ],
+  "language": "de",
+  "document_type": "law",
+  "source": "de-bbesg.pdf",
+  "source_page": 73,
+  "reference": "de/de-bbesg-p073.txt"
+ },
+ {
+  "id": "de-bbesg-p073-scan",
+  "pages": [
+   "de/de-bbesg-p073-scan.jpg"
+  ],
+  "features": [
+   "table",
+   "simulated_scan"
+  ],
+  "language": "de",
+  "document_type": "law",
+  "source": "de-bbesg.pdf",
+  "source_page": 73,
+  "reference": "de/de-bbesg-p073.txt"
+ },
+ {
+  "id": "de-bbesg-p077",
+  "pages": [
+   "de/de-bbesg-p077.png"
+  ],
+  "features": [
+   "table",
+   "clean_digital"
+  ],
+  "language": "de",
+  "document_type": "law",
+  "source": "de-bbesg.pdf",
+  "source_page": 77,
+  "reference": "de/de-bbesg-p077.txt"
+ },
+ {
+  "id": "de-bbesg-p077-scan",
+  "pages": [
+   "de/de-bbesg-p077-scan.jpg"
+  ],
+  "features": [
+   "table",
+   "simulated_scan"
+  ],
+  "language": "de",
+  "document_type": "law",
+  "source": "de-bbesg.pdf",
+  "source_page": 77,
+  "reference": "de/de-bbesg-p077.txt"
+ },
+ {
+  "id": "de-bbesg-p081",
+  "pages": [
+   "de/de-bbesg-p081.png"
+  ],
+  "features": [
+   "table",
+   "clean_digital"
+  ],
+  "language": "de",
+  "document_type": "law",
+  "source": "de-bbesg.pdf",
+  "source_page": 81,
+  "reference": "de/de-bbesg-p081.txt"
+ },
+ {
+  "id": "de-bbesg-p081-scan",
+  "pages": [
+   "de/de-bbesg-p081-scan.jpg"
+  ],
+  "features": [
+   "table",
+   "simulated_scan"
+  ],
+  "language": "de",
+  "document_type": "law",
+  "source": "de-bbesg.pdf",
+  "source_page": 81,
+  "reference": "de/de-bbesg-p081.txt"
+ },
+ {
+  "id": "de-bbesg-p083",
+  "pages": [
+   "de/de-bbesg-p083.png"
+  ],
+  "features": [
+   "table",
+   "clean_digital"
+  ],
+  "language": "de",
+  "document_type": "law",
+  "source": "de-bbesg.pdf",
+  "source_page": 83,
+  "reference": "de/de-bbesg-p083.txt"
+ },
+ {
+  "id": "de-bbesg-p040",
+  "pages": [
+   "de/de-bbesg-p040.png"
+  ],
+  "features": [
+   "table",
+   "clean_digital"
+  ],
+  "language": "de",
+  "document_type": "law",
+  "source": "de-bbesg.pdf",
+  "source_page": 40,
+  "reference": "de/de-bbesg-p040.txt"
+ },
+ {
+  "id": "de-bbesg-p041",
+  "pages": [
+   "de/de-bbesg-p041.png"
+  ],
+  "features": [
+   "table",
+   "clean_digital"
+  ],
+  "language": "de",
+  "document_type": "law",
+  "source": "de-bbesg.pdf",
+  "source_page": 41,
+  "reference": "de/de-bbesg-p041.txt"
+ },
+ {
+  "id": "de-aregv-p016",
+  "pages": [
+   "de/de-aregv-p016.png"
+  ],
+  "features": [
+   "formula",
+   "clean_digital"
+  ],
+  "language": "de",
+  "document_type": "regulation",
+  "source": "de-aregv.pdf",
+  "source_page": 16,
+  "reference": "de/de-aregv-p016.txt"
+ },
+ {
+  "id": "de-aregv-p016-scan",
+  "pages": [
+   "de/de-aregv-p016-scan.jpg"
+  ],
+  "features": [
+   "formula",
+   "simulated_scan"
+  ],
+  "language": "de",
+  "document_type": "regulation",
+  "source": "de-aregv.pdf",
+  "source_page": 16,
+  "reference": "de/de-aregv-p016.txt"
+ },
+ {
+  "id": "de-aregv-p023",
+  "pages": [
+   "de/de-aregv-p023.png"
+  ],
+  "features": [
+   "formula",
+   "clean_digital"
+  ],
+  "language": "de",
+  "document_type": "regulation",
+  "source": "de-aregv.pdf",
+  "source_page": 23,
+  "reference": "de/de-aregv-p023.txt"
+ },
+ {
+  "id": "de-aregv-p023-scan",
+  "pages": [
+   "de/de-aregv-p023-scan.jpg"
+  ],
+  "features": [
+   "formula",
+   "simulated_scan"
+  ],
+  "language": "de",
+  "document_type": "regulation",
+  "source": "de-aregv.pdf",
+  "source_page": 23,
+  "reference": "de/de-aregv-p023.txt"
+ },
+ {
+  "id": "de-aregv-p024",
+  "pages": [
+   "de/de-aregv-p024.png"
+  ],
+  "features": [
+   "formula",
+   "clean_digital"
+  ],
+  "language": "de",
+  "document_type": "regulation",
+  "source": "de-aregv.pdf",
+  "source_page": 24,
+  "reference": "de/de-aregv-p024.txt"
+ },
+ {
+  "id": "de-aregv-p024-scan",
+  "pages": [
+   "de/de-aregv-p024-scan.jpg"
+  ],
+  "features": [
+   "formula",
+   "simulated_scan"
+  ],
+  "language": "de",
+  "document_type": "regulation",
+  "source": "de-aregv.pdf",
+  "source_page": 24,
+  "reference": "de/de-aregv-p024.txt"
+ },
+ {
+  "id": "de-aregv-p026",
+  "pages": [
+   "de/de-aregv-p026.png"
+  ],
+  "features": [
+   "formula",
+   "clean_digital"
+  ],
+  "language": "de",
+  "document_type": "regulation",
+  "source": "de-aregv.pdf",
+  "source_page": 26,
+  "reference": "de/de-aregv-p026.txt"
+ },
+ {
+  "id": "de-aregv-p028",
+  "pages": [
+   "de/de-aregv-p028.png"
+  ],
+  "features": [
+   "formula",
+   "clean_digital"
+  ],
+  "language": "de",
+  "document_type": "regulation",
+  "source": "de-aregv.pdf",
+  "source_page": 28,
+  "reference": "de/de-aregv-p028.txt"
+ },
+ {
+  "id": "de-aregv-p029",
+  "pages": [
+   "de/de-aregv-p029.png"
+  ],
+  "features": [
+   "formula",
+   "clean_digital"
+  ],
+  "language": "de",
+  "document_type": "regulation",
+  "source": "de-aregv.pdf",
+  "source_page": 29,
+  "reference": "de/de-aregv-p029.txt"
+ },
+ {
+  "id": "de-bundestag-plenar-p010",
+  "pages": [
+   "de/de-bundestag-plenar-p010.png"
+  ],
+  "features": [
+   "multi_column",
+   "clean_digital"
+  ],
+  "language": "de",
+  "document_type": "parliamentary",
+  "source": "de-bundestag-plenar.pdf",
+  "source_page": 10,
+  "reference": "de/de-bundestag-plenar-p010.txt"
+ },
+ {
+  "id": "de-bundestag-plenar-p010-scan",
+  "pages": [
+   "de/de-bundestag-plenar-p010-scan.jpg"
+  ],
+  "features": [
+   "multi_column",
+   "simulated_scan"
+  ],
+  "language": "de",
+  "document_type": "parliamentary",
+  "source": "de-bundestag-plenar.pdf",
+  "source_page": 10,
+  "reference": "de/de-bundestag-plenar-p010.txt"
+ },
+ {
+  "id": "de-bundestag-plenar-p020",
+  "pages": [
+   "de/de-bundestag-plenar-p020.png"
+  ],
+  "features": [
+   "multi_column",
+   "clean_digital"
+  ],
+  "language": "de",
+  "document_type": "parliamentary",
+  "source": "de-bundestag-plenar.pdf",
+  "source_page": 20,
+  "reference": "de/de-bundestag-plenar-p020.txt"
+ },
+ {
+  "id": "de-bundestag-plenar-p020-scan",
+  "pages": [
+   "de/de-bundestag-plenar-p020-scan.jpg"
+  ],
+  "features": [
+   "multi_column",
+   "simulated_scan"
+  ],
+  "language": "de",
+  "document_type": "parliamentary",
+  "source": "de-bundestag-plenar.pdf",
+  "source_page": 20,
+  "reference": "de/de-bundestag-plenar-p020.txt"
+ },
+ {
+  "id": "de-bundestag-plenar-p030",
+  "pages": [
+   "de/de-bundestag-plenar-p030.png"
+  ],
+  "features": [
+   "multi_column",
+   "clean_digital"
+  ],
+  "language": "de",
+  "document_type": "parliamentary",
+  "source": "de-bundestag-plenar.pdf",
+  "source_page": 30,
+  "reference": "de/de-bundestag-plenar-p030.txt"
+ },
+ {
+  "id": "de-bundestag-plenar-p030-scan",
+  "pages": [
+   "de/de-bundestag-plenar-p030-scan.jpg"
+  ],
+  "features": [
+   "multi_column",
+   "simulated_scan"
+  ],
+  "language": "de",
+  "document_type": "parliamentary",
+  "source": "de-bundestag-plenar.pdf",
+  "source_page": 30,
+  "reference": "de/de-bundestag-plenar-p030.txt"
+ },
+ {
+  "id": "de-bundestag-plenar-p040",
+  "pages": [
+   "de/de-bundestag-plenar-p040.png"
+  ],
+  "features": [
+   "multi_column",
+   "clean_digital"
+  ],
+  "language": "de",
+  "document_type": "parliamentary",
+  "source": "de-bundestag-plenar.pdf",
+  "source_page": 40,
+  "reference": "de/de-bundestag-plenar-p040.txt"
+ },
+ {
+  "id": "de-bundestag-plenar-p050",
+  "pages": [
+   "de/de-bundestag-plenar-p050.png"
+  ],
+  "features": [
+   "multi_column",
+   "clean_digital"
+  ],
+  "language": "de",
+  "document_type": "parliamentary",
+  "source": "de-bundestag-plenar.pdf",
+  "source_page": 50,
+  "reference": "de/de-bundestag-plenar-p050.txt"
+ },
+ {
+  "id": "de-bundestag-plenar-p060",
+  "pages": [
+   "de/de-bundestag-plenar-p060.png"
+  ],
+  "features": [
+   "multi_column",
+   "clean_digital"
+  ],
+  "language": "de",
+  "document_type": "parliamentary",
+  "source": "de-bundestag-plenar.pdf",
+  "source_page": 60,
+  "reference": "de/de-bundestag-plenar-p060.txt"
+ }
+]

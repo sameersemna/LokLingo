@@ -1,0 +1,28 @@
+{
+    "python.formatting.provider": "yapf",
+    "workbench.colorCustomizations": {
+        "activityBar.activeBackground": "#373f69",
+        "activityBar.activeBorder": "#7880aa",
+        "activityBar.background": "#373f69",
+        "activityBar.foreground": "#e7e7e7",
+        "activityBar.inactiveForeground": "#e7e7e799",
+        "activityBarBadge.background": "#7880aa",
+        "activityBarBadge.foreground": "#15202b",
+        "sash.hoverBorder": "#373f69",
+        "commandCenter.border": "#e7e7e799",
+        "statusBar.background": "#1E2650",
+        "statusBar.foreground": "#e7e7e7",
+        "statusBarItem.hoverBackground": "#373f69",
+        "statusBarItem.remoteBackground": "#1E2650",
+        "statusBarItem.remoteForeground": "#e7e7e7",
+        "titleBar.activeBackground": "#1E2650",
+        "titleBar.activeForeground": "#e7e7e7",
+        "titleBar.inactiveBackground": "#1E265099",
+        "titleBar.inactiveForeground": "#e7e7e799"
+    },
+    "peacock.color": "#1E2650",
+    "python.terminal.activateEnvInCurrentTerminal": true,
+    "chat.tools.terminal.autoApprove": {
+        "npm install": true
+    }
+}
