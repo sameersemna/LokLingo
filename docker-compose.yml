@@ -63,7 +63,7 @@ services:
       OCR_SHARED_STORAGE_DIR: "${OCR_SHARED_STORAGE_DIR:-/tmp/loklingo}"
       MAX_PDF_UPLOAD_BYTES: "${MAX_PDF_UPLOAD_BYTES:-104857600}"
       MAX_PDF_PAGES: "${MAX_PDF_PAGES:-200}"
-      OLLAMA_BASE_URL: "${OCR_OLLAMA_BASE_URL:-http://loklingo-ollama:11434}"
+      OLLAMA_BASE_URL: "${OCR_OLLAMA_BASE_URL:-http://host.docker.internal:11434}"
       OCR_DET_LIMIT_SIDE_LEN: "${OCR_DET_LIMIT_SIDE_LEN:-1280}"
       OCR_DOC_UNWARPING: "${OCR_DOC_UNWARPING:-false}"
       OCR_DOC_ORIENTATION_CLASSIFY: "${OCR_DOC_ORIENTATION_CLASSIFY:-false}"
@@ -88,40 +88,16 @@ services:
     volumes:
       - pdf_uploads:${OCR_SHARED_STORAGE_DIR:-/tmp/loklingo}:ro
       - ocr_models:/home/ocr/.paddlex
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
     ports:
       - "${OCR_HOST_PORT:-8000}:8000"
-    depends_on:
-      loklingo-ollama:
-        condition: service_healthy
     healthcheck:
       test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
       interval: 20s
       timeout: 10s
       retries: 3
       start_period: 30s
-    networks:
-      - loklingo-net
-
-  loklingo-ollama:
-    image: ollama/ollama:latest
-    container_name: loklingo-ollama
-    restart: unless-stopped
-    # Ollama has no built-in authentication; its HTTP API is exposed on
-    # the host by default. To avoid the unauthenticated host port, the
-    # base compose does NOT publish any host port — the container is
-    # reachable from the other LokLingo services over loklingo-net only.
-    # For local development you can opt in to host exposure with:
-    #   docker compose --profile ollama-host up ...
-    # See guide/security-hardening.md ("Ollama port exposure") for
-    # context, detection, and recovery.
-    volumes:
-      - ollama_data:/root/.ollama
-    healthcheck:
-      test: ["CMD", "ollama", "list"]
-      interval: 20s
-      timeout: 10s
-      retries: 5
-      start_period: 20s
     networks:
       - loklingo-net
 
@@ -184,6 +160,5 @@ networks:
 
 volumes:
   pdf_uploads:
-  ollama_data:
   ocr_models:
   uocr_models:

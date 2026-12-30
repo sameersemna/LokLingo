@@ -186,7 +186,7 @@ Important variables:
 * `OCR_MAX_FALLBACKS`: max number of provider failovers allowed per OCR request, defaults to `2`
 * `OCR_UNLIMITED_PROVIDER_TIMEOUT_SECONDS`: timeout for the optional Unlimited OCR provider, defaults to `900`
 * `OCR_SHARED_STORAGE_DIR`: shared directory mounted into backend and OCR containers for zero-copy OCR requests, defaults to `/tmp/loklingo`
-* `OCR_OLLAMA_BASE_URL`: OCR service Ollama endpoint for correction (`http://loklingo-ollama:11434` in compose)
+* `OCR_OLLAMA_BASE_URL`: external Ollama endpoint for correction and VLM fallback (default `http://host.docker.internal:11434` in Compose). It must be reachable from the OCR container.
 * `OCR_CORRECTION_ENABLED`: enables LLM post-correction for low-confidence OCR segments (default `false`)
 * `OCR_CORRECTION_MODEL`: correction model name, default `Keyvan/german-ocr`
 * `OCR_CORRECTION_TIMEOUT`: per-correction call timeout in seconds (default `8.0`)
@@ -278,13 +278,13 @@ In production, `REDIS_URL` must point to an external Redis instance.
 
 OCR correction is local-only and designed to improve scanned document quality by correcting only low-confidence OCR regions. It ships with a German fine-tuned model by default; additional languages can be enabled via `OCR_CORRECTION_LANGS` with a suitable per-language model. Corrected lines that diverge too far from the raw OCR output are rejected automatically (`OCR_CORRECTION_MIN_SIMILARITY`) to guard against LLM hallucination. Arabic-script languages (`ar`, `ur`, `fa`, `he`) use right-to-left reading order automatically.
 
-Pull required local models:
+Pull the required models on the machine running the external Ollama service:
 
 ```bash
-docker compose exec loklingo-ollama ollama pull Keyvan/german-ocr
-docker compose exec loklingo-ollama ollama pull Keyvan/german-ocr-3.1
-docker compose exec loklingo-ollama ollama pull qwen2.5-vl
-docker compose exec loklingo-ollama ollama pull minicpm-v
+ollama pull Keyvan/german-ocr
+ollama pull Keyvan/german-ocr-3.1
+ollama pull qwen2.5-vl
+ollama pull minicpm-v
 ```
 
 Enable correction in `.env`:
@@ -292,15 +292,17 @@ Enable correction in `.env`:
 ```bash
 OCR_CORRECTION_ENABLED=true
 OCR_CORRECTION_MODEL=Keyvan/german-ocr
-OCR_OLLAMA_BASE_URL=http://loklingo-ollama:11434
+OCR_OLLAMA_BASE_URL=http://host.docker.internal:11434
 ```
 
 Quick model availability check:
 
 ```bash
-docker compose exec loklingo-ollama ollama list
+ollama list
 curl http://localhost:8000/health
 ```
+
+The host Ollama API must accept connections from the Docker network; loopback-only binding or firewall rules may prevent access. Set `OCR_OLLAMA_BASE_URL` to a reachable private IP endpoint if needed; OCR's local-only check does not accept arbitrary hostnames. OCR correction and VLM fallback use Ollama's native API, not a generic OpenAI-compatible API. See [Ollama security guidance](guide/security-hardening.md#ollama-port-exposure-lan-risk).
 
 The OCR health payload includes correction status, selected model, and cumulative correction metrics. If Ollama is unavailable or the model is missing, OCR falls back to raw PaddleOCR output without failing the request.
 

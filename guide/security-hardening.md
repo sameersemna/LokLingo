@@ -82,16 +82,19 @@ Frontend nginx runs as non-root user and listens on container port **8080** (hos
 ## Network exposure checklist
 
 - [ ] Firewall restricts `3000`, `28080`, `8000` to trusted LAN only
-- [ ] Prefer not exposing OCR (`8000`) and Ollama (`11434`) beyond the Docker network when possible
+- [ ] Restrict OCR (`8000`) and external Ollama (`11434`) to trusted clients
 - [ ] Grafana password is not `admin`
 - [ ] Postgres uses `sslmode=require` when off-host
 - [ ] Redis requires a password and is not bound to `0.0.0.0` without ACL
 
 ## Ollama port exposure (LAN risk)
 
-The `loklingo-ollama` container is published on the host at
-`${OLLAMA_HOST_PORT:-11434}:11434`. By default it is reachable from any
-host that can reach the LAN.
+LokLingo does not run an Ollama container. Its optional OCR correction and
+VLM fallback use an externally managed Ollama API. The Compose default is
+`http://host.docker.internal:11434`; it works only if the host service and
+firewall permit connections from the Docker network. Configure
+`OCR_OLLAMA_BASE_URL` to a reachable private IP endpoint if needed; OCR's
+local-only check does not accept arbitrary hostnames.
 
 **Why this matters**
 
@@ -105,33 +108,18 @@ host that can reach the LAN.
 
 **Recommended mitigations** (apply in order of preference)
 
-1. **LAN-only is the baseline.** Bind Ollama to a private IP only:
-   `OLLAMA_HOST_PORT` should not be published beyond the LAN, and the
-   host firewall should block external traffic to it.
-2. **Drop the host port entirely if not needed.** Edit
-   `docker-compose.yml` and remove the `ports:` mapping for
-   `loklingo-ollama`. The OCR service and backend will still reach it
-   over the `loklingo-net` Docker network. The frontend never needs to
-   talk to Ollama directly.
-3. **Restrict with iptables/nftables.** Example for an internal-only
-   `11434`:
-   ```bash
-   iptables -A INPUT -p tcp --dport 11434 -s 192.168.0.0/16 -j ACCEPT
-   iptables -A INPUT -p tcp --dport 11434 -j DROP
-   ```
-4. **Reverse proxy with auth.** Front Ollama with Caddy/nginx and
-   require HTTP basic auth. (LokLingo does not ship this; document any
-   custom addition in `guide/reliability-runbook.md`.)
-5. **Move Ollama off the LAN host entirely.** Run on a separate
-   workstation that is only reachable over a private link.
+1. Bind Ollama to a private interface and restrict access to trusted clients,
+   including the Docker network when OCR features need it.
+2. If a separate service is used, place it on a trusted private network.
+3. Disable optional correction and VLM fallback when access is not needed.
+   The frontend never needs to contact Ollama directly.
 
 **Detection**
 
 - `scripts/check-lan-access.sh` confirms the LAN reachability of
   published ports; integrate it into your change-control.
-- Watch for unexpected `ollama list` or `ollama pull` activity in
-  container logs (`docker logs loklingo-ollama`). Ollama logs every
-  request to stdout.
+- Watch the external Ollama service logs for unexpected model listing,
+  downloads, or inference requests.
 
 **Recovery if exposed**
 

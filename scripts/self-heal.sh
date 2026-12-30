@@ -123,8 +123,7 @@ heal_once() {
   if [[ "$ocr_code" != "200" ]]; then
     fail "OCR health not 200"
     restart_service loklingo-ocr
-    # OCR often depends on Ollama for correction path
-    restart_service loklingo-ollama
+    warn "if OCR correction or VLM fallback is enabled, check the external Ollama service separately"
     actions=$((actions + 1))
   else
     ok "OCR health"

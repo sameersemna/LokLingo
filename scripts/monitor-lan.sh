@@ -53,7 +53,7 @@ fi
 
 printf '\nSystem usage:\n'
 if command -v docker >/dev/null 2>&1; then
-  docker stats --no-stream --format '  {{.Name}} CPU={{.CPUPerc}} MEM={{.MemUsage}}' loklingo-backend loklingo-ocr loklingo-ollama loklingo-frontend 2>/dev/null || true
+  docker stats --no-stream --format '  {{.Name}} CPU={{.CPUPerc}} MEM={{.MemUsage}}' loklingo-backend loklingo-ocr loklingo-frontend 2>/dev/null || true
 fi
 
 if command -v nvidia-smi >/dev/null 2>&1; then

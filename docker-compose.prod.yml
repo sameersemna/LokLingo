@@ -75,26 +75,6 @@ services:
         max-file: "5"
     restart: unless-stopped
 
-  loklingo-ollama:
-    profiles:
-      - production
-    security_opt:
-      - no-new-privileges:true
-    logging:
-      driver: json-file
-      options:
-        max-size: "20m"
-        max-file: "5"
-    mem_limit: 8g
-    cpus: "4.0"
-    healthcheck:
-      test: ["CMD", "ollama", "list"]
-      interval: 20s
-      timeout: 10s
-      retries: 8
-      start_period: 30s
-    restart: unless-stopped
-
   loklingo-frontend:
     profiles:
       - production

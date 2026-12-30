@@ -131,7 +131,7 @@ OCR_SURYA_CONFIDENCE_THRESHOLD = _get_env_float("OCR_SURYA_CONFIDENCE_THRESHOLD"
 # higher-confidence text (ensemble voting improves char accuracy — arXiv:1802.10038).
 OCR_ENSEMBLE_ENABLED = os.getenv("OCR_ENSEMBLE_ENABLED", "false").strip().lower() in {"1", "true", "yes", "on"}
 OCR_ENSEMBLE_IOU_THRESHOLD = _get_env_float("OCR_ENSEMBLE_IOU_THRESHOLD", 0.3)
-OLLAMA_BASE_URL = os.getenv("OLLAMA_BASE_URL", "http://loklingo-ollama:11434").strip() or "http://loklingo-ollama:11434"
+OLLAMA_BASE_URL = os.getenv("OLLAMA_BASE_URL", "http://127.0.0.1:11434").strip() or "http://127.0.0.1:11434"
 OCR_UNLIMITED_REQUEST_TIMEOUT = _get_env_int("OCR_UNLIMITED_REQUEST_TIMEOUT", 600)
 OCR_SHARED_STORAGE_DIR = os.path.realpath(os.getenv("OCR_SHARED_STORAGE_DIR", "")) if os.getenv("OCR_SHARED_STORAGE_DIR", "") else ""
 

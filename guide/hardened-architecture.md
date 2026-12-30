@@ -109,7 +109,7 @@ flowchart LR
 | backend | `loklingo` | read-only (prod) | drop ALL | tmpfs `/tmp`; pdf volume RW |
 | frontend | `nginx` | read-only (prod) | drop ALL | listens 8080; dynamic resolver |
 | ocr | `ocr` | RW (models) | drop ALL | shared volume RO for inputs |
-| ollama | image default | RW data vol | no-new-privileges | host port optional |
+| ollama | external service | externally managed | externally managed | restrict API access to trusted clients |
 
 ## Fallback & self-healing matrix
 

@@ -34,6 +34,8 @@ async function unusedPort() {
 
 async function main() {
   const config = JSON.parse(command("docker", ["compose", "--profile", "production", "-f", "docker-compose.yml", "-f", "docker-compose.prod.yml", "config", "--format", "json"]))
+  assert.equal(config.services["loklingo-ollama"], undefined, "Ollama must remain external to the stack")
+  assert.equal(config.services["loklingo-ocr"].depends_on?.["loklingo-ollama"], undefined, "OCR must not depend on a managed Ollama container")
   const originalProject = config.name
   const modelSource = config.volumes.ocr_models.name
   const ports = { frontend: await unusedPort(), backend: await unusedPort(), ocr: await unusedPort() }
@@ -50,7 +52,6 @@ async function main() {
     service.ports = [{ target: role === "ocr" ? 8000 : 8080, published: String(ports[role]), host_ip: "127.0.0.1", protocol: "tcp" }]
   }
   for (const network of Object.values(config.networks)) delete network.name
-  delete config.volumes.ollama_data
   for (const [name, volume] of Object.entries(config.volumes)) volume.name = `${project}_${name}`
   const backend = config.services["loklingo-backend"]
   backend.environment.REDIS_URL = "redis://validation-redis:6379/0"

@@ -33,7 +33,7 @@ bash guide/ops/reliability-recovery.sh replay-dead <job-id>
 | Scenario | Doc | First actions |
 | --- | --- | --- |
 | OCR container crash / unhealthy | [ocr-crash.md](ocr-crash.md) | `docker restart loklingo-ocr`; check shared volume; fallback providers |
-| Ollama down (correction / OCR chain) | [ollama-unavailable.md](ollama-unavailable.md) | restart ollama; disable correction; use paddle/tesseract only |
+| Ollama down (correction / OCR chain) | [ollama-unavailable.md](ollama-unavailable.md) | check external Ollama; disable correction; use paddle/tesseract only |
 | Redis queue corruption | [queue-corruption.md](queue-corruption.md) | inspect keys; drain DLQ; restore from backup if needed |
 | Stuck inflight jobs | [stuck-jobs.md](stuck-jobs.md) | RecoverStale on dequeue; backend restart; lower upload rate limits |
 | LiteLLM / translation outage | reliability runbook + circuit breaker alerts | wait for circuit recovery; enable Ollama/OpenAI-compat failover providers |
